@@ -1,0 +1,84 @@
+GET https://localhost:8443/api/v1/cia/check   role: auditor
+HTTP 200
+{
+  "status": "ready",
+  "checked_at": "2026-12-05T05:18:07+00:00",
+  "checks": [
+    {
+      "name": "multichain_node",
+      "ok": true,
+      "critical": false,
+      "detail": "Node ready - chain medgovchain, block 424, RPC port 4382"
+    },
+    {
+      "name": "governance_policy",
+      "ok": true,
+      "critical": false,
+      "detail": "v3 - VERIFIED ON CHAIN"
+    },
+    {
+      "name": "biobert_files",
+      "ok": true,
+      "critical": true,
+      "detail": "BioBERT v1.1 files present"
+    },
+    {
+      "name": "ml_models",
+      "ok": true,
+      "critical": true,
+      "detail": "rf, svm, gb present"
+    },
+    {
+      "name": "knowledge_bases",
+      "ok": true,
+      "critical": true,
+      "detail": "pakistan_drap: ready, international_openfda: ready"
+    },
+    {
+      "name": "file_integrity",
+      "ok": true,
+      "critical": true,
+      "detail": "all protected files match the manifest"
+    }
+  ],
+  "files": [
+    {
+      "file": "mimic_biobert_517_mapped.csv",
+      "status": "OK",
+      "expected": "d6949c07774f6a8928d2fe06001b5b00b762205bd345858ef6acf1271bf281a8",
+      "actual": "d6949c07774f6a8928d2fe06001b5b00b762205bd345858ef6acf1271bf281a8"
+    },
+    {
+      "file": "feature_mapping_report.csv",
+      "status": "OK",
+      "expected": "adad6081b1960e18ba0691e663caebaf1684cdda50eac1483370c43482f929e3",
+      "actual": "adad6081b1960e18ba0691e663caebaf1684cdda50eac1483370c43482f929e3"
+    },
+    {
+      "file": "feature_schema_517.csv",
+      "status": "OK",
+      "expected": "08ee750c5f4224100736a83099a33dd67144ce6944e42270f79d19be380d5ee0",
+      "actual": "08ee750c5f4224100736a83099a33dd67144ce6944e42270f79d19be380d5ee0"
+    },
+    {
+      "file": "ml_metrics.json",
+      "status": "OK",
+      "expected": "69749828089f215b57645c23fbba9016305e69ac83dd1094938e6f189db6aed0",
+      "actual": "69749828089f215b57645c23fbba9016305e69ac83dd1094938e6f189db6aed0"
+    },
+    {
+      "file": "biobert_ner_head.joblib",
+      "status": "OK",
+      "expected": "588a7d595411d091fbf3dfd165b481817eee92fd7a9ccd26fe5473300f43894a",
+      "actual": "588a7d595411d091fbf3dfd165b481817eee92fd7a9ccd26fe5473300f43894a"
+    },
+    {
+      "file": "rf.joblib",
+      "status": "OK",
+      "expected": "bd0f329703afe0132c5232319a1c635c2ced80e16a2ffde3417b093dda3dc9ba",
+      "actual": "bd0f329703afe0132c5232319a1c635c2ced80e16a2ffde3417b093dda3dc9ba"
+    },
+    {
+      "file": "svm.joblib",
+      "status": "OK",
+      "expected": "889b2743502fb124e91c146

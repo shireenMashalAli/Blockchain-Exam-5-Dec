@@ -1,0 +1,349 @@
+{
+  "unseen_synonyms_ner": {
+    "entities": 344,
+    "found": 344,
+    "recall": 1.0,
+    "false_spans": 4,
+    "note": "same sentence templates as training, so this score is optimistic"
+  },
+  "handwritten_dev": {
+    "sentences": 20,
+    "biobert_only": {
+      "precision": 0.962,
+      "recall": 0.694,
+      "f1": 0.806,
+      "tp": 25,
+      "fp": 1,
+      "fn": 11
+    },
+    "full_system": {
+      "precision": 0.967,
+      "recall": 0.806,
+      "f1": 0.879,
+      "tp": 29,
+      "fp": 1,
+      "fn": 7
+    },
+    "negation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    },
+    "errors": [
+      {
+        "text": "I threw up twice last night and my stomach is cramping.",
+        "expected": [
+          "abdominal_pain",
+          "vomiting"
+        ],
+        "got": [
+          "vomiting"
+        ],
+        "unmapped": [
+          {
+            "text": "my stomach",
+            "closest": "Headache",
+            "similarity": 0.479
+          },
+          {
+            "text": "cramping",
+            "closest": "Abdominal pain",
+            "similarity": 0.563
+          }
+        ]
+      },
+      {
+        "text": "There is a burning sensation when I urinate.",
+        "expected": [
+          "dysuria"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "burning sensation when",
+            "closest": "Numbness or tingling",
+            "similarity": 0.511
+          },
+          {
+            "text": "urinate",
+            "closest": "Urinary retention",
+            "similarity": 0.695
+          }
+        ]
+      },
+      {
+        "text": "My lower back has been aching for two weeks.",
+        "expected": [
+          "back_pain"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "lower back",
+            "closest": "Back pain",
+            "similarity": 0.463
+          },
+          {
+            "text": "aching",
+            "closest": "Numbness or tingling",
+            "similarity": 0.731
+          }
+        ]
+      },
+      {
+        "text": "I feel hot and I am shivering.",
+        "expected": [
+          "chills",
+          "fever"
+        ],
+        "got": [
+          "chills",
+          "dyspnea"
+        ],
+        "unmapped": []
+      },
+      {
+        "text": "My skin and eyes have turned yellow.",
+        "expected": [
+          "jaundice"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "skin",
+            "closest": "Fatigue",
+            "similarity": 0.768
+          },
+          {
+            "text": "eyes",
+            "closest": "Seizure",
+            "similarity": 0.725
+          },
+          {
+            "text": "yellow",
+            "closest": "Seizure",
+            "similarity": 0.766
+          }
+        ]
+      },
+      {
+        "text": "I have acid coming up into my throat after meals.",
+        "expected": [
+          "heartburn"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "acid coming up into my throat",
+            "closest": "Nausea",
+            "similarity": 0.568
+          }
+        ]
+      },
+      {
+        "text": "My heart keeps pounding and my hands go numb.",
+        "expected": [
+          "numbness",
+          "palpitations"
+        ],
+        "got": [
+          "numbness"
+        ],
+        "unmapped": [
+          {
+            "text": "heart",
+            "closest": "Seizure",
+            "similarity": 0.746
+          },
+          {
+            "text": "pounding",
+            "closest": "Fatigue",
+            "similarity": 0.71
+          },
+          {
+            "text": "my hands",
+            "closest": "Headache",
+            "similarity": 0.58
+          }
+        ]
+      }
+    ]
+  },
+  "handwritten_test": {
+    "sentences": 25,
+    "biobert_only": {
+      "precision": 0.846,
+      "recall": 0.629,
+      "f1": 0.721,
+      "tp": 22,
+      "fp": 4,
+      "fn": 13
+    },
+    "full_system": {
+      "precision": 0.857,
+      "recall": 0.686,
+      "f1": 0.762,
+      "tp": 24,
+      "fp": 4,
+      "fn": 11
+    },
+    "negation": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0
+    },
+    "errors": [
+      {
+        "text": "My throat is sore and my nose is blocked.",
+        "expected": [
+          "runny_nose",
+          "sore_throat"
+        ],
+        "got": [
+          "numbness"
+        ],
+        "unmapped": [
+          {
+            "text": "throat",
+            "closest": "Vomiting",
+            "similarity": 0.793
+          },
+          {
+            "text": "nose",
+            "closest": "Fatigue",
+            "similarity": 0.796
+          },
+          {
+            "text": "blocked",
+            "closest": "Shortness of breath",
+            "similarity": 0.684
+          }
+        ]
+      },
+      {
+        "text": "Every joint in my body hurts and I am very tired.",
+        "expected": [
+          "fatigue",
+          "joint_pain"
+        ],
+        "got": [
+          "fatigue"
+        ],
+        "unmapped": [
+          {
+            "text": "joint in my body hurts",
+            "closest": "Back pain",
+            "similarity": 0.522
+          }
+        ]
+      },
+      {
+        "text": "I haven't had any diarrhea, just stomach cramps.",
+        "expected": [
+          "abdominal_pain"
+        ],
+        "got": [],
+        "unmapped": []
+      },
+      {
+        "text": "It stings when I pass urine and I go very often.",
+        "expected": [
+          "dysuria",
+          "urinary_frequency"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "pass urine",
+            "closest": "Urinary incontinence",
+            "similarity": 0.471
+          }
+        ]
+      },
+      {
+        "text": "My chest feels tight and my left arm is tingling.",
+        "expected": [
+          "chest_pain",
+          "numbness"
+        ],
+        "got": [
+          "anxiety",
+          "dyspnea",
+          "numbness"
+        ],
+        "unmapped": [
+          {
+            "text": "left arm",
+            "closest": "Swelling (oedema)",
+            "similarity": 0.29
+          }
+        ]
+      },
+      {
+        "text": "I feel dizzy and weak.",
+        "expected": [
+          "dizziness",
+          "weakness"
+        ],
+        "got": [
+          "dizziness",
+          "dyspnea"
+        ],
+        "unmapped": []
+      },
+      {
+        "text": "I have lost a lot of weight and I sweat heavily at night.",
+        "expected": [
+          "sweating",
+          "weight_loss"
+        ],
+        "got": [],
+        "unmapped": [
+          {
+            "text": "lost",
+            "closest": "Fatigue",
+            "similarity": 0.716
+          },
+          {
+            "text": "lot of weight",
+            "closest": "Weight loss",
+            "similarity": 0.313
+          },
+          {
+            "text": "sweat heavily at",
+            "closest": "Nosebleed",
+            "similarity": 0.3
+          }
+        ]
+      },
+      {
+        "text": "My vision is blurry and I have a severe headache.",
+        "expected": [
+          "blurred_vision",
+          "headache"
+        ],
+        "got": [
+          "headache"
+        ],
+        "unmapped": [
+          {
+            "text": "vision",
+            "closest": "Confusion / altered mental state",
+            "similarity": 0.722
+          },
+          {
+            "text": "blurry",
+            "closest": "Blurred or lost vision",
+            "similarity": 0.466
+          }
+        ]
+      }
+    ]
+  }
+}

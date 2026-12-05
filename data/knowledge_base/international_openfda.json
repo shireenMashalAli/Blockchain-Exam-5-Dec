@@ -1,0 +1,928 @@
+{
+  "formulary": "international_openfda",
+  "title": "International - openFDA (United States)",
+  "built_on": "2026-12-04T22:44:36+00:00",
+  "notes": [
+    "domperidone: no branded single-ingredient product with a label in openFDA",
+    "guaifenesin: no human, oral, single-ingredient product found in the DRAP register"
+  ],
+  "medicines": [
+    {
+      "key": "paracetamol",
+      "category": "Analgesic / antipyretic",
+      "symptoms": [
+        "fever",
+        "headache",
+        "muscle_pain",
+        "back_pain",
+        "joint_pain"
+      ],
+      "avoid_if": [
+        "liver_disease",
+        "alcohol",
+        "anticoagulant"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "Uses temporarily relieves minor aches and pains due to: minor pain of arthritis muscular aches backache premenstrual and menstrual cramps the common cold headache toothache temporarily reduces fever",
+      "contraindications": "Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. if you are allergic to acetaminophen or any of the inactive ingredients in this product",
+      "warnings": "Ask a doctor before use if you have liver disease Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin Warnings Liver warning This product contains acetaminophen. Severe liver damage may occur if you take more than 6 caplets in 24 hours, which is the maximum daily amount with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert acetaminophen may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If a skin reaction occurs, stop use and seek medical help right away. Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. [shortened - see source]",
+      "clinical_source": "openFDA label of TYLENOL 8 HR ARTHRITIS PAIN, 20261125",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391963c-022d-1433-e063-6294a90aac90",
+      "verified_on": "2026-12-04T22:43:06+00:00",
+      "generic_name": "Acetaminophen",
+      "products": [
+        {
+          "brand": "TYLENOL 8 HR ARTHRITIS PAIN",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-575",
+          "registration_date": "20261125",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391963c-022d-1433-e063-6294a90aac90"
+        },
+        {
+          "brand": "Tylenol Extra Strength",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-937",
+          "registration_date": "20260722",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891"
+        },
+        {
+          "brand": "Green Guard Maximum Non-Aspirin",
+          "company": "Unifirst First Aid Corporation",
+          "registration_no": "NDC 47682-009",
+          "registration_date": "20261201",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f77d4d-839e-4d96-9f24-0254e6a47b81"
+        },
+        {
+          "brand": "Regular Strength Pain Reliever",
+          "company": "INGLES MARKETS, INC.",
+          "registration_no": "NDC 62936-0102",
+          "registration_date": "20261126",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f06fe167-8a16-14d9-e053-2a95a90a1a0f"
+        },
+        {
+          "brand": "equate pain reliever",
+          "company": "WALMART INC.",
+          "registration_no": "NDC 79903-174",
+          "registration_date": "20261116",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a20273e-a4d1-4c38-9efb-e6347f8dc14e"
+        },
+        {
+          "brand": "Pain Relief",
+          "company": "DISCOUNT DRUG MART",
+          "registration_no": "NDC 53943-298",
+          "registration_date": "20261110",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Acetaminophen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146c735b-5081-4de4-9025-d939d560bbba"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "ibuprofen",
+      "category": "Non-steroidal anti-inflammatory (NSAID)",
+      "symptoms": [
+        "fever",
+        "headache",
+        "muscle_pain",
+        "back_pain",
+        "joint_pain"
+      ],
+      "avoid_if": [
+        "peptic_ulcer",
+        "ckd",
+        "heart_failure",
+        "ischemic_heart",
+        "hypertension",
+        "liver_disease",
+        "anticoagulant",
+        "asthma",
+        "stroke"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "Uses temporarily relieves minor aches and pains due to: headache toothache backache menstrual cramps the common cold muscular aches minor pain of arthritis temporarily reduces fever",
+      "contraindications": "Do not use if you have ever had an allergic reaction to any other pain reliever/fever reducer right before or after heart surgery",
+      "warnings": "Ask a doctor before use if stomach bleeding warning applies to you you have problems or serious side effects from taking pain relievers or fever reducers you have a history of stomach problems, such as heartburn you have high blood pressure, heart disease, liver cirrhosis, kidney disease, asthma, or had a stroke you are taking a diuretic Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin taking any other drug Warnings Allergy alert: Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin. Symptoms may include: hives facial swelling asthma (wheezing) shock skin reddening rash blisters If an allergic reaction occurs, stop use and seek medical help right away. [shortened - see source]",
+      "clinical_source": "openFDA label of ADVIL, 20261103",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+      "verified_on": "2026-12-04T22:43:16+00:00",
+      "generic_name": "Ibuprofen",
+      "products": [
+        {
+          "brand": "ADVIL",
+          "company": "Haleon US Holdings LLC",
+          "registration_no": "NDC 0573-0150",
+          "registration_date": "20261103",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89"
+        },
+        {
+          "brand": "ADVIL MIGRAINE",
+          "company": "Haleon US Holdings LLC",
+          "registration_no": "NDC 0573-0168",
+          "registration_date": "20260729",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4a6219d-4ad4-0119-4cf8-7fc39b4b5979"
+        },
+        {
+          "brand": "Advil Liquigel",
+          "company": "Select Consumer Group",
+          "registration_no": "NDC 85237-1785",
+          "registration_date": "20260703",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ca6bc9d-090f-e412-e063-6394a90a6876"
+        },
+        {
+          "brand": "Motrin IB",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-230",
+          "registration_date": "20261028",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d21129f8-4d96-4e36-bc39-a534306dd77e"
+        },
+        {
+          "brand": "Motrin IB Migraine",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-120",
+          "registration_date": "20251222",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34818110-5291-4bda-9571-bd77d90bba7c"
+        },
+        {
+          "brand": "Motrin IB, TRAVEL BASIX",
+          "company": "Lil' Drug Store Products, Inc.",
+          "registration_no": "NDC 66715-6412",
+          "registration_date": "20251210",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Ibuprofen",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c2b99756-3e03-4d9f-9ce6-7db879afe3a1"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "ondansetron",
+      "category": "Antiemetic (5-HT3 antagonist)",
+      "symptoms": [
+        "nausea",
+        "vomiting"
+      ],
+      "avoid_if": [
+        "arrhythmia",
+        "heart_failure"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "The label covers nausea and vomiting caused by chemotherapy, radiotherapy or surgery. Any other use is a doctor's decision.",
+      "indications": "1 INDICATIONS AND USAGE Ondansetron tablets are indicated for the prevention of nausea and vomiting associated with: highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m 2 . initial and repeat courses of moderately emetogenic cancer chemotherapy. radiotherapy in patients receiving either total body irradiation, single high-dose fraction to the abdomen, or daily fractions to the abdomen. Ondansetron tablets are also indicated for the prevention of postoperative nausea and/or vomiting. [shortened - see source]",
+      "contraindications": "4 CONTRAINDICATIONS Ondansetron tablets are contraindicated in patients: known to have hypersensitivity (e.g., anaphylaxis) to ondansetron or any of the components of the formulation [see Adverse Reactions (6.2 )]. receiving concomitant apomorphine due to the risk of profound hypotension and loss of consciousness. Patients known to have hypersensitivity (e.g., anaphylaxis) to ondansetron or any components of the formulation. ( 4 ) Concomitant use of apomorphine. ( 4 )",
+      "warnings": "5 WARNINGS AND PRECAUTIONS Hypersensitivity Reactions Including Anaphylaxis and Bronchospasm : Discontinue ondansetron tablets if suspected. Monitor and treat promptly per standard of care until signs and symptoms resolve. ( 5.1 ) QT Interval Prolongation and Torsade de Pointes : Avoid in patients with congenital long QT syndrome; monitor with electrocardiograms (ECGs) if concomitant electrolyte abnormalities, cardiac failure or arrhythmias, or use of other QT prolonging drugs. ( 5.2 ) Serotonin Syndrome : Reported with 5-HT 3 receptor antagonists alone but particularly with concomitant use of serotonergic drugs. If such symptoms occur, discontinue ondansetron tablets and initiate supportive treatment. If concomitant use of ondansetron tablets with other serotonergic drugs is clinically warranted, patients should be made aware of a potential increased risk for serotonin syndrome. [shortened - see source]",
+      "clinical_source": "openFDA label of Ondansetron, 20261125",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61206929-9fbf-cb6a-e063-6394a90a792c",
+      "verified_on": "2026-12-04T22:43:30+00:00",
+      "generic_name": "Ondansetron",
+      "products": [
+        {
+          "brand": "Ondansetron (unbranded generic)",
+          "company": "Advanced Rx of Tennessee, LLC",
+          "registration_no": "NDC 80425-0603",
+          "registration_date": "20261125",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61206929-9fbf-cb6a-e063-6394a90a792c"
+        },
+        {
+          "brand": "Ondansetron Hydrochloride (unbranded generic)",
+          "company": "PD-Rx Pharmaceuticals, Inc.",
+          "registration_no": "NDC 43063-792",
+          "registration_date": "20261112",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b675b09-fe40-435c-b91a-c61cdf767fbf"
+        },
+        {
+          "brand": "Ondansetron Hydrochloride (unbranded generic)",
+          "company": "QPharma, Inc.",
+          "registration_no": "NDC 42708-179",
+          "registration_date": "20261111",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbe71308-2927-2467-e053-6394a90aa419"
+        },
+        {
+          "brand": "Ondansetron Hydrochloride (unbranded generic)",
+          "company": "A-S Medication Solutions",
+          "registration_no": "NDC 50090-3178",
+          "registration_date": "20261012",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=674ea285-8f84-4603-9655-82200c523fe5"
+        },
+        {
+          "brand": "Ondansetron Hydrochloride (unbranded generic)",
+          "company": "Preferred Pharmaceuticals, Inc.",
+          "registration_no": "NDC 68788-9368",
+          "registration_date": "20261009",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14276805-4e99-4bbe-ad76-ffc06eddb38a"
+        },
+        {
+          "brand": "Ondansetron Hydrochloride (unbranded generic)",
+          "company": "REMEDYREPACK INC.",
+          "registration_no": "NDC 70518-4145",
+          "registration_date": "20261005",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Ondansetron Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=960e2104-18c3-4cfa-abf6-f1b30c452918"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "dextromethorphan",
+      "category": "Cough suppressant",
+      "symptoms": [
+        "cough"
+      ],
+      "avoid_if": [
+        "asthma",
+        "copd",
+        "tobacco"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "Use temporarily relieves cough due to minor throat and bronchial irritation as may occur with the common cold or inhaled irritants the impulse to cough to help you get to sleep",
+      "contraindications": "Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product.",
+      "warnings": "Ask a doctor before use if you have chronic cough that lasts such as occurs with smoking, asthma, or emphysema cough that occurs with too much phlegm (mucus) Warnings Do not use if you are now taking a prescription monoamine oxidase inhibitor (MAOI) (certain drugs for depression, psychiatric, or emotional conditions, or Parkinson's disease), or for 2 weeks after stopping the MAOI drug. If you do not know if your prescription drug contains an MAOI, ask a doctor or pharmacist before taking this product. Ask a doctor before use if you have chronic cough that lasts such as occurs with smoking, asthma, or emphysema cough that occurs with too much phlegm (mucus) Stop use and ask a doctor if cough lasts more than 7 days, comes back, or occurs with fever, rash, or persistent headache. These could be signs of a serious condition. [shortened - see source]",
+      "clinical_source": "openFDA label of Delsym Cough, 20260527",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a43d59f9-3a6c-4a7c-b98d-b86d6035f716",
+      "verified_on": "2026-12-04T22:43:39+00:00",
+      "generic_name": "Dextromethorphan",
+      "products": [
+        {
+          "brand": "Delsym Cough",
+          "company": "Reckitt Benckiser LLC",
+          "registration_no": "NDC 72854-351",
+          "registration_date": "20260527",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Dextromethorphan Hydrobromide",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a43d59f9-3a6c-4a7c-b98d-b86d6035f716"
+        },
+        {
+          "brand": "Robitussin Direct Cough",
+          "company": "Haleon US Holdings LLC",
+          "registration_no": "NDC 0031-9302",
+          "registration_date": "20260730",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Dextromethorphan Hydrobromide",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c9556b-063a-4fb3-96f6-1d4ffa495ed4"
+        },
+        {
+          "brand": "ROBITUSSIN LONG-ACTING COUGHGELS",
+          "company": "Haleon US Holdings LLC",
+          "registration_no": "NDC 0031-8743",
+          "registration_date": "20260729",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Dextromethorphan Hydrobromide",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472c5c1f-eb5a-444b-a17e-f0d71007fb15"
+        },
+        {
+          "brand": "ROBITUSSIN LONG-ACTING COUGH Soft CHEWS",
+          "company": "Haleon US Holdings LLC",
+          "registration_no": "NDC 0031-9310",
+          "registration_date": "20251125",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Dextromethorphan Hydrobromide",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f22248b7-7abd-4df7-a986-dae357ebe8f1"
+        },
+        {
+          "brand": "Cough DM",
+          "company": "CVS Pharmacy",
+          "registration_no": "NDC 59779-384",
+          "registration_date": "20261125",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Dextromethorphan Hydrobromide",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=956f0bd4-3266-4754-9bd2-ac480e3bcbce"
+        }
+      ],
+      "register_matches": 5
+    },
+    {
+      "key": "guaifenesin",
+      "category": "Expectorant",
+      "symptoms": [
+        "cough"
+      ],
+      "avoid_if": [
+        "asthma",
+        "copd",
+        "tobacco"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "USE(S) helps loosen phlegm (mucus) and thin bronchial secretions to rid the bronchial passageways of bothersome mucus and make coughs more productive",
+      "contraindications": "DO NOT USE For children under 12 years of age.",
+      "warnings": "ASK A DOCTOR BEFORE USE IF YOU HAVE Persistent or chronic cough such as occurs with smoking, asthma, chronic bronchitis, or emphysema. Cough accompanied by too much phlegm (mucus). WARNING . STOP USE AND A ASK DOCTOR IF Cough lasts more than 7 days, comes back, or occurs with fever, rash, or persistent headache. These could be signs of a serious illness.",
+      "clinical_source": "openFDA label of MUCUS RELIEF, 20261130",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5074b172-311b-43e2-e063-6394a90aa70f",
+      "verified_on": "2026-12-04T22:43:47+00:00",
+      "generic_name": "Guaifenesin",
+      "products": [
+        {
+          "brand": "MUCUS RELIEF",
+          "company": "YYBA Corp",
+          "registration_no": "NDC 73581-403",
+          "registration_date": "20261130",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Guaifenesin",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5074b172-311b-43e2-e063-6394a90aa70f"
+        },
+        {
+          "brand": "Walgreen Cherry",
+          "company": "WALGREEN COMPANY",
+          "registration_no": "NDC 0363-7043",
+          "registration_date": "20261124",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Guaifenesin",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f1cb4a5-1ebd-483c-bf82-16931da00e05"
+        },
+        {
+          "brand": "Respiratory Relief",
+          "company": "Schwabe North America, Inc",
+          "registration_no": "NDC 53499-5295",
+          "registration_date": "20261113",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Guaifenesin",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f683041a-4ff9-42a5-9047-a9a3140a8758"
+        }
+      ],
+      "register_matches": 3
+    },
+    {
+      "key": "loperamide",
+      "category": "Antidiarrhoeal",
+      "symptoms": [
+        "diarrhea"
+      ],
+      "avoid_if": [
+        "liver_disease",
+        "arrhythmia"
+      ],
+      "avoid_symptoms": [
+        "fever",
+        "melena"
+      ],
+      "scope_note": "",
+      "indications": "Use controls symptoms of diarrhea, including Travelers' Diarrhea",
+      "contraindications": "Do not use if you have bloody or black stool in children under 12 years of age",
+      "warnings": "Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs. Warnings Allergy alert: Do not use if you have ever had a rash or other allergic reaction to loperamide HCl Heart alert: Taking more than directed can cause serious heart problems or death Do not use if you have bloody or black stool in children under 12 years of age Ask a doctor before use if you have fever mucus in the stool a history of liver disease a history of abnormal heart rhythm Ask a doctor or pharmacist before use if you are taking a prescription drug. Loperamide may interact with certain prescription drugs. When using this product tiredness, drowsiness, or dizziness may occur. [shortened - see source]",
+      "clinical_source": "openFDA label of Imodium A-D, 20251222",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31bfcbb4-c58c-4edc-ac68-356a448b7507",
+      "verified_on": "2026-12-04T22:43:50+00:00",
+      "generic_name": "Loperamide",
+      "products": [
+        {
+          "brand": "Imodium A-D",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-367",
+          "registration_date": "20251222",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loperamide Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31bfcbb4-c58c-4edc-ac68-356a448b7507"
+        },
+        {
+          "brand": "First Aid Direct Anti-Diarrheal",
+          "company": "Cintas Corp",
+          "registration_no": "NDC 42961-103",
+          "registration_date": "20261130",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loperamide Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942b5af1-835e-41dd-bf65-e5b68352aa46"
+        },
+        {
+          "brand": "Anti-Diarrheal",
+          "company": "HEB",
+          "registration_no": "NDC 37808-988",
+          "registration_date": "20261116",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loperamide Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ea49be2-1744-4d14-bc43-09d35fd4b3c7"
+        },
+        {
+          "brand": "anti diarrheal",
+          "company": "Meijer Distribution Inc",
+          "registration_no": "NDC 41250-224",
+          "registration_date": "20261028",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loperamide Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06a0530b-b06a-466b-b366-82a2a9f7c05c"
+        }
+      ],
+      "register_matches": 4
+    },
+    {
+      "key": "omeprazole",
+      "category": "Proton pump inhibitor",
+      "symptoms": [
+        "heartburn"
+      ],
+      "avoid_if": [],
+      "avoid_symptoms": [
+        "dysphagia",
+        "melena"
+      ],
+      "scope_note": "",
+      "indications": "Use(s) treats frequent heartburn (occurs 2 or more days a week) not intended for immediate relief of heartburn; this drug may take 1 to 4 days for full effect",
+      "contraindications": "Do not use if you have: trouble or pain swallowing food, vomiting with blood, or bloody or black stools heartburn with lightheadedness, sweating or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadednes frequent chest pain These may be signs of a serious condition. See your doctor.",
+      "warnings": "Ask a doctor before use if you have : had heartburn over 3 months. This may be a sign of a more serious condition. frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs. Warnings Allergy alert: do not use if you are allergic to omeprazole omeprazole may cause severe skin reactions. Symptoms may include: skin reddening blisters rash If an allergic reaction occurs, stop use and seek medical help right away. [shortened - see source]",
+      "clinical_source": "openFDA label of Omeprazole, 20261201",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0186d317-fbef-ba4c-450f-5955db30a414",
+      "verified_on": "2026-12-04T22:43:59+00:00",
+      "generic_name": "Omeprazole",
+      "products": [
+        {
+          "brand": "Omeprazole (unbranded generic)",
+          "company": "Target Corporation",
+          "registration_no": "NDC 82442-108",
+          "registration_date": "20261201",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0186d317-fbef-ba4c-450f-5955db30a414"
+        },
+        {
+          "brand": "Omeprazole (unbranded generic)",
+          "company": "Major Pharmaceuticals",
+          "registration_no": "NDC 0904-6917",
+          "registration_date": "20261120",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afda9d2c-b141-4c32-a5b4-e850974b30a3"
+        },
+        {
+          "brand": "Omeprazole (unbranded generic)",
+          "company": "American Health Packaging",
+          "registration_no": "NDC 60687-597",
+          "registration_date": "20261117",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205652e1-7fbc-4b6a-bbd6-2fd346d812df"
+        },
+        {
+          "brand": "Omeprazole (unbranded generic)",
+          "company": "Walmart Inc.",
+          "registration_no": "NDC 79903-305",
+          "registration_date": "20261116",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5168ccd9-31b4-3a49-85b9-4f202cd99f6b"
+        },
+        {
+          "brand": "OMEPRAZOLE (unbranded generic)",
+          "company": "Amazon.com Services LLC",
+          "registration_no": "NDC 72288-541",
+          "registration_date": "20261116",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad585722-e963-4b2b-b99f-f21f8cb24297"
+        },
+        {
+          "brand": "Omeprazole (unbranded generic)",
+          "company": "PD-Rx Pharmaceuticals, Inc.",
+          "registration_no": "NDC 43063-743",
+          "registration_date": "20261111",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Omeprazole",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e235ef89-3592-4ca1-8c13-d7ce84b1001c"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "famotidine",
+      "category": "H2 blocker",
+      "symptoms": [
+        "heartburn"
+      ],
+      "avoid_if": [
+        "ckd"
+      ],
+      "avoid_symptoms": [
+        "dysphagia",
+        "melena"
+      ],
+      "scope_note": "",
+      "indications": "Uses relieves heartburn associated with acid indigestion and sour stomach prevents heartburn associated with acid indigestion and sour stomach brought on by eating or drinking certain food and beverages",
+      "contraindications": "Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools. These may be signs of a serious condition. See your doctor. with other acid reducers",
+      "warnings": "Ask a doctor before use if you have had heartburn over 3 months. This may be a sign of a more serious condition. heartburn with lightheadedness, sweating, or dizziness chest pain or shoulder pain with shortness of breath; sweating; pain spreading to arms, neck or shoulders; or lightheadedness frequent chest pain frequent wheezing, particularly with heartburn unexplained weight loss nausea or vomiting stomach pain kidney disease Ask a doctor or pharmacist before use if you are taking a prescription drug. Acid reducers may interact with certain prescription drugs. Warnings Allergy alert Do not use if you are allergic to famotidine or other acid reducers Do not use if you have trouble or pain swallowing food, vomiting with blood, or bloody or black stools. These may be signs of a serious condition. See your doctor. [shortened - see source]",
+      "clinical_source": "openFDA label of Pepcid AC Original Strength, 20260206",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54f4086f-e443-4e7e-8c7e-94e152e1c256",
+      "verified_on": "2026-12-04T22:44:08+00:00",
+      "generic_name": "Famotidine",
+      "products": [
+        {
+          "brand": "Pepcid AC Original Strength",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 16837-872",
+          "registration_date": "20260206",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54f4086f-e443-4e7e-8c7e-94e152e1c256"
+        },
+        {
+          "brand": "Maximum Strength PEPCID AC Icy Cool Mint",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 16837-889",
+          "registration_date": "20241111",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f343092-4fc7-1fff-e063-6294a90aba6e"
+        },
+        {
+          "brand": "PEPCID AC Maximum Strength",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 16837-855",
+          "registration_date": "20241111",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2854047f-c5c4-43c3-8ef2-5c0a84a307f2"
+        },
+        {
+          "brand": "Pepcid AC",
+          "company": "Lil' Drug Store Products, Inc.",
+          "registration_no": "NDC 66715-9748",
+          "registration_date": "20240109",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14406cd8-468b-403d-9be2-43decd304214"
+        },
+        {
+          "brand": "Acid Reducer",
+          "company": "Demoulas Super Markets, Inc.",
+          "registration_no": "NDC 53942-443",
+          "registration_date": "20261105",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63b6012e-0221-48ab-a142-2d302ed6476a"
+        },
+        {
+          "brand": "Rolaids ACID DEFENSE",
+          "company": "The Procter & Gamble Manufacturing Company",
+          "registration_no": "NDC 84126-367",
+          "registration_date": "20261002",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Famotidine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bdbeabb-6b06-5468-e063-6394a90a03c9"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "cetirizine",
+      "category": "Antihistamine",
+      "symptoms": [
+        "runny_nose",
+        "itching"
+      ],
+      "avoid_if": [
+        "ckd",
+        "liver_disease"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: • runny nose • sneezing • itchy, watery eyes • itching of the nose or throat",
+      "contraindications": "Do not use if you have ever had an allergic reaction to this product or any of its ingredients or to an antihistamine containing hydroxyzine.",
+      "warnings": "Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose. Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives. Warnings Do not use if you have ever had an allergic reaction to this product or any of its ingredients or to an antihistamine containing hydroxyzine. Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose. Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives. When using this product • drowsiness may occur • avoid alcoholic drinks • alcohol, sedatives, and tranquilizers may increase drowsiness • be careful when driving a motor vehicle or operating machinery Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away. [shortened - see source]",
+      "clinical_source": "openFDA label of Zyrtec Allergy Cetirizine HCl, 20261109",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cef432-41ac-768c-e063-6294a90a38fa",
+      "verified_on": "2026-12-04T22:44:16+00:00",
+      "generic_name": "Cetirizine",
+      "products": [
+        {
+          "brand": "Zyrtec Allergy",
+          "company": "Select Consumer Group",
+          "registration_no": "NDC 85237-2960",
+          "registration_date": "20260713",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=568960cf-2c8f-f1b0-e063-6294a90aebc7"
+        },
+        {
+          "brand": "Zyrtec",
+          "company": "Kenvue Brands LLC",
+          "registration_no": "NDC 50580-753",
+          "registration_date": "20260427",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc613bd5-70fd-1d9b-e053-2995a90a41cd"
+        },
+        {
+          "brand": "24 HOUR ALLERGY",
+          "company": "Walgreens",
+          "registration_no": "NDC 0363-1219",
+          "registration_date": "20261116",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3168f2c-27a7-4dd7-9770-e91443a580f1"
+        },
+        {
+          "brand": "Allergy Relief",
+          "company": "Pioneer Life Sciences, LLC",
+          "registration_no": "NDC 72090-028",
+          "registration_date": "20261113",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205b42e0-9d02-4755-9ee6-5883147abeb3"
+        },
+        {
+          "brand": "Indoor and Outdoor Allergy Relief",
+          "company": "Famora Inc.",
+          "registration_no": "NDC 87509-0002",
+          "registration_date": "20261111",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a94d25c-aacf-4f5c-b406-815f0e1d0611"
+        },
+        {
+          "brand": "signature care allergy relief",
+          "company": "Safeway",
+          "registration_no": "NDC 21130-090",
+          "registration_date": "20261029",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Cetirizine Hydrochloride",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24099cbf-61ee-4ec8-a4ec-95a66ceaa0c0"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "loratadine",
+      "category": "Antihistamine",
+      "symptoms": [
+        "runny_nose",
+        "itching"
+      ],
+      "avoid_if": [
+        "ckd",
+        "liver_disease"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose sneezing itchy, watery eyes itching of the nose or throat",
+      "contraindications": "Do Not Use Do not use if you have ever had an allergic reaction to this product or any of its ingredients.",
+      "warnings": "AS a doctor before use if you have Ask a doctor before use if you have liver or kidney disease. Your doctor should determine if you need a different dose. Stop use and ask a doctor if Stop use and ask a doctor if an allergic reaction to this product occurs. Seek medical help right away.",
+      "clinical_source": "openFDA label of Claritin Chewables Bubblegum Dye Free, 20261124",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=610b9a0a-fc3c-ae3b-e063-6394a90a5fb4",
+      "verified_on": "2026-12-04T22:44:23+00:00",
+      "generic_name": "Loratadine",
+      "products": [
+        {
+          "brand": "Claritin Chewables Bubblegum Dye Free",
+          "company": "Bayer HealthCare LLC.",
+          "registration_no": "NDC 11523-8262",
+          "registration_date": "20261124",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=610b9a0a-fc3c-ae3b-e063-6394a90a5fb4"
+        },
+        {
+          "brand": "Claritin Chewables 10mg Grape Dye Free",
+          "company": "Bayer HealthCare LLC.",
+          "registration_no": "NDC 11523-8255",
+          "registration_date": "20261120",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60b873a2-0a5f-298c-e063-6394a90aa90d"
+        },
+        {
+          "brand": "Claritin Chewables Grape Dye Free",
+          "company": "Bayer HealthCare LLC.",
+          "registration_no": "NDC 11523-8261",
+          "registration_date": "20261119",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60a417e6-d416-33b3-e063-6394a90a9366"
+        },
+        {
+          "brand": "Claritin Liquid Gels",
+          "company": "Bayer HealthCare LLC.",
+          "registration_no": "NDC 11523-8297",
+          "registration_date": "20261112",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60178dbc-8dd1-71ef-e063-6294a90ab210"
+        },
+        {
+          "brand": "Claritin",
+          "company": "Select Consumer Group",
+          "registration_no": "NDC 85237-1630",
+          "registration_date": "20251228",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c9ad1f8-e8ef-bcd0-e063-6394a90ac20e"
+        },
+        {
+          "brand": "Claritin Reditabs",
+          "company": "Bayer HealthCare LLC",
+          "registration_no": "NDC 11523-7202",
+          "registration_date": "20251205",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Otc Drug",
+          "active_ingredient": "Loratadine",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7dc04b48-f053-4e4b-a493-9e8286d2a791"
+        }
+      ],
+      "register_matches": 6
+    },
+    {
+      "key": "lactulose",
+      "category": "Osmotic laxative",
+      "symptoms": [
+        "constipation"
+      ],
+      "avoid_if": [
+        "diabetes"
+      ],
+      "avoid_symptoms": [],
+      "scope_note": "",
+      "indications": "INDICATIONS AND USAGE For the treatment of constipation. In patients with a history of chronic constipation, lactulose solution therapy increases the number of bowel movements per day and the number of days on which bowel movements occur.",
+      "contraindications": "CONTRAINDICATIONS Since lactulose solution contains galactose (less than 1.6 g/15 mL), it is contraindicated in patients who require a low galactose diet.",
+      "warnings": "WARNINGS A theoretical hazard may exist for patients being treated with lactulose solution who may be required to undergo electrocautery procedures during proctoscopy or colonoscopy. Accumulation of H 2 gas in significant concentration in the presence of an electrical spark may result in an explosive reaction. Although this complication has not been reported with lactulose, patients on lactulose therapy undergoing such procedures should have a thorough bowel cleansing with a non-fermentable solution. Insufflation of CO 2 as an additional safeguard may be pursued but is considered to be a redundant measure.",
+      "clinical_source": "openFDA label of LACTULOSE, 20261019",
+      "clinical_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fb6e908-893c-5a57-e063-6294a90a1bfc",
+      "verified_on": "2026-12-04T22:44:30+00:00",
+      "generic_name": "Lactulose",
+      "products": [
+        {
+          "brand": "Enulose",
+          "company": "Bryant Ranch Prepack",
+          "registration_no": "NDC 63629-8800",
+          "registration_date": "20241218",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Lactulose",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa3aae7c-6f98-4fbb-85dc-32affe9874d5"
+        },
+        {
+          "brand": "Generlac",
+          "company": "Chartwell RX, LLC",
+          "registration_no": "NDC 62135-892",
+          "registration_date": "20240716",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Lactulose",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35207edd-a5fe-4369-a079-7a8b0d2f2e91"
+        },
+        {
+          "brand": "Constulose",
+          "company": "Actavis Pharma, Inc.",
+          "registration_no": "NDC 45963-439",
+          "registration_date": "20220601",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Lactulose",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=461ec39f-eeb4-4460-9b5c-62367d47162b"
+        },
+        {
+          "brand": "KRISTALOSE",
+          "company": "Cumberland Pharmaceuticals Inc.",
+          "registration_no": "NDC 66220-719",
+          "registration_date": "20180917",
+          "registration_status": "Label published by FDA",
+          "dosage_form": "Human Prescription Drug",
+          "active_ingredient": "Lactulose",
+          "country": "United States",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=535dd1ea-b567-49f7-9a84-8ea91e78c466"
+        }
+      ],
+      "register_matches": 4
+    }
+  ],
+  "limitation": "Registration does not prove that a product is in stock in pharmacies."
+}

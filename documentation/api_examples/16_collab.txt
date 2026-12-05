@@ -1,0 +1,457 @@
+GET https://localhost:8443/api/v1/collaboration/PROC-CEF76E24606D   role: auditor
+HTTP 200
+{
+  "processing_id": "PROC-CEF76E24606D",
+  "session_id": null,
+  "governance_enabled": true,
+  "status": "completed",
+  "log": [
+    {
+      "seq": 1,
+      "t_ms": 3,
+      "from": "USER",
+      "to": "user_interaction",
+      "message_type": "user.request",
+      "message_id": "MSG-CF53F96999F5460F",
+      "payload_sha256": "002f60b0d8cbc69e6790aa351bf6db31d76c479b8a4c2208124d2074ff4c663b",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 2,
+      "t_ms": 15,
+      "from": "governance",
+      "to": "blockchain",
+      "message_type": "blockchain.verify_policy",
+      "message_id": "MSG-2175C1A91EFA4886",
+      "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 3,
+      "t_ms": 17,
+      "from": "orchestrator",
+      "to": "nlp",
+      "message_type": "nlp.prepare",
+      "message_id": "MSG-5C4FF6CC0B464FD8",
+      "payload_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 4,
+      "t_ms": 18,
+      "from": "user_interaction",
+      "to": "orchestrator",
+      "message_type": "user.request.result",
+      "message_id": "MSG-1EDB0F95BF1E47A0",
+      "payload_sha256": "3f499f994598c28f2eb03d2ba2e3b03e40c86e85b3f5d2989919b2f8356975fa",
+      "status": "completed",
+      "ms": 4,
+      "summary": "request validated, session PROC-CEF76E24606D"
+    },
+    {
+      "seq": 5,
+      "t_ms": 23,
+      "from": "nlp",
+      "to": "orchestrator",
+      "message_type": "nlp.prepare.result",
+      "message_id": "MSG-789E7AB2D6B74589",
+      "payload_sha256": "8b3672675b76c87458b60299026e82b2326cc88ff0f5af408808ee64b19437da",
+      "status": "completed",
+      "ms": 2,
+      "summary": "BioBERT v1.1 and NER layer loaded"
+    },
+    {
+      "seq": 6,
+      "t_ms": 97,
+      "from": "blockchain",
+      "to": "orchestrator",
+      "message_type": "blockchain.verify_policy.result",
+      "message_id": "MSG-BCD1096034394CB7",
+      "payload_sha256": "03023f97bcef8569216dbc0cabb7869dfbd894e5b0aabcc444483ae67a72763a",
+      "status": "completed",
+      "ms": 80,
+      "summary": "policy v3 - VERIFIED ON CHAIN"
+    },
+    {
+      "seq": 7,
+      "t_ms": 99,
+      "from": "user_interaction",
+      "to": "governance",
+      "message_type": "governance.pre_check",
+      "message_id": "MSG-B4D0AC3E926449BA",
+      "payload_sha256": "831f240f2e99ae9055b85e61befc0053e6f6b415d884f38c389909bf04fb881f",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 8,
+      "t_ms": 106,
+      "from": "governance",
+      "to": "orchestrator",
+      "message_type": "governance.pre_check.result",
+      "message_id": "MSG-1E6459FB8D1148AA",
+      "payload_sha256": "fac4967a3d0913708b5de1cc4df5c87dd3c0b33db3863c00cbcef8be32baa973",
+      "status": "completed",
+      "ms": 4,
+      "summary": "policy v3: allowed; formulary 'pakistan_drap'"
+    },
+    {
+      "seq": 9,
+      "t_ms": 109,
+      "from": "governance",
+      "to": "nlp",
+      "message_type": "nlp.extract",
+      "message_id": "MSG-D4D79FAE0ED54E2B",
+      "payload_sha256": "eeb232eb18780ce615d3294f7f2221831acd5f492330dd80cce40edaa7571dc3",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 10,
+      "t_ms": 420,
+      "from": "nlp",
+      "to": "orchestrator",
+      "message_type": "nlp.extract.result",
+      "message_id": "MSG-BD75D186DC364347",
+      "payload_sha256": "ad8afcdf7162d4ba0fbebb3e605990110d52560436add1ff4aa51e58be3bfe73",
+      "status": "completed",
+      "ms": 308,
+      "summary": "symptoms: Nausea, Vomiting, Cough, Fever; 517 features, 4 known"
+    },
+    {
+      "seq": 11,
+      "t_ms": 425,
+      "from": "governance",
+      "to": "knowledge_base",
+      "message_type": "kb.search",
+      "message_id": "MSG-08AE03B2AA0F4D44",
+      "payload_sha256": "49d8918723a25106329c999a4ba6ff1c31243dea55f3cefa9ec3ff3f266deed5",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 12,
+      "t_ms": 425,
+      "from": "nlp",
+      "to": "feature_mapping",
+      "message_type": "mapping.map",
+      "message_id": "MSG-5B5256940F7D4EC8",
+      "payload_sha256": "fa962032f69a641da55f6de429aeec06b389cbd7c7ff3ccaebd7dcafdfdaeee7",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 13,
+      "t_ms": 1479,
+      "from": "knowledge_base",
+      "to": "orchestrator",
+      "message_type": "kb.search.result",
+      "message_id": "MSG-6FEB16B989F448DD",
+      "payload_sha256": "514d5da13bd5bb114473d4d81ba15619fb720dadd3aac93a13fc0466cc8459d7",
+      "status": "completed",
+      "ms": 1052,
+      "summary": "5 medicine(s) from 'pakistan_drap', 0 withheld"
+    },
+    {
+      "seq": 14,
+      "t_ms": 1511,
+      "from": "feature_mapping",
+      "to": "orchestrator",
+      "message_type": "mapping.map.result",
+      "message_id": "MSG-3AD7982DC7A84004",
+      "payload_sha256": "153e93fff52d8c30549eda519346ee66cae4c96165fc2443ef584d13f62ca566",
+      "status": "completed",
+      "ms": 1082,
+      "summary": "3 of 4 entities in MIMIC-IV demo; 513 features not mentioned; record saved; 1 failure(s) reported"
+    },
+    {
+      "seq": 15,
+      "t_ms": 1516,
+      "from": "feature_mapping",
+      "to": "ml",
+      "message_type": "ml.predict",
+      "message_id": "MSG-E0D7B4E3EBE44FCB",
+      "payload_sha256": "124612825193e62f580a0e40012ab42dcbacc825413b10887749955771d2f057",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 16,
+      "t_ms": 2251,
+      "from": "ml",
+      "to": "orchestrator",
+      "message_type": "ml.predict.result",
+      "message_id": "MSG-690859D1FF814BAD",
+      "payload_sha256": "127d9e37f1fdb3f046bcd82c94d91cb77937222e677158cb9e3d64c64a337a89",
+      "status": "completed",
+      "ms": 733,
+      "summary": "Ensemble (soft voting): Other (52%, uncalibrated; test accuracy 46%)"
+    },
+    {
+      "seq": 17,
+      "t_ms": 2255,
+      "from": "ml",
+      "to": "governance",
+      "message_type": "governance.release_check",
+      "message_id": "MSG-40E45E8B97894FFB",
+      "payload_sha256": "c0dee3e02c492c6d0c06fc13b922f5d9cc896c6b88285e0bccf844d8a6b1690c",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 18,
+      "t_ms": 2259,
+      "from": "governance",
+      "to": "orchestrator",
+      "message_type": "governance.release_check.result",
+      "message_id": "MSG-52F5993168914BEA",
+      "payload_sha256": "3181420e837692905f7b38b5cfd6c477edbe8a7318c8358361f4de53cab8aee3",
+      "status": "completed",
+      "ms": 2,
+      "summary": "release approved: 3 of 3 checks passed; audit entry prepared"
+    },
+    {
+      "seq": 19,
+      "t_ms": 2261,
+      "from": "governance",
+      "to": "blockchain",
+      "message_type": "blockchain.record_audit",
+      "message_id": "MSG-31E6DB41086A4D7B",
+      "payload_sha256": "bd4fa7b797f99105485a1a91b897958677dfc400d2a84e45ab2231bddb70f3cc",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 20,
+      "t_ms": 2369,
+      "from": "blockchain",
+      "to": "orchestrator",
+      "message_type": "blockchain.record_audit.result",
+      "message_id": "MSG-C36BA1F7854B4A6E",
+      "payload_sha256": "83cda0fdefbd07fadffc2b2617d61886d01a017bf91ec1c3c0eea25cd19a437b",
+      "status": "completed",
+      "ms": 105,
+      "summary": "audit entry 17885b274ddbc3cc... read back: True"
+    },
+    {
+      "seq": 21,
+      "t_ms": 2388,
+      "from": "orchestrator",
+      "to": "reporting",
+      "message_type": "report.build",
+      "message_id": "MSG-A060A624847947A8",
+      "payload_sha256": "4e01c299f167fc3ac798ccc074c7c5699e58cc8e28de1723073871591693ceb3",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 22,
+      "t_ms": 2754,
+      "from": "reporting",
+      "to": "orchestrator",
+      "message_type": "report.build.result",
+      "message_id": "MSG-138DB12B288B4776",
+      "payload_sha256": "ab4ad38283cfa330a1724b63c549c8269c33d42ec1ee31085309440727c7aa4e",
+      "status": "completed",
+      "ms": 357,
+      "summary": "report prepared (completed)"
+    },
+    {
+      "seq": 23,
+      "t_ms": 2756,
+      "from": "reporting",
+      "to": "user_interaction",
+      "message_type": "user.deliver",
+      "message_id": "MSG-1D5268F054DC4042",
+      "payload_sha256": "631b1286d7528febd938dbf465a81f4f18eaf147a165e28e6e28904a3547e9a0",
+      "status": "sent",
+      "attempt": 1,
+      "routed_by": "orchestrator"
+    },
+    {
+      "seq": 24,
+      "t_ms": 2759,
+      "from": "user_interaction",
+      "to": "orchestrator",
+      "message_type": "user.deliver.result",
+      "message_id": "MSG-137D36E9D4594E45",
+      "payload_sha256": "7b47f673b014361fecf3dab59e95a1acfe98be8ccf8ff5aaf8930b5d86937242",
+      "status": "completed",
+      "ms": 1,
+      "summary": "result returned to the user"
+    },
+    {
+      "seq": 25,
+      "t_ms": 2760,
+      "from": "user_interaction",
+      "to": "USER",
+      "message_type": "final_result",
+      "status": "completed"
+    }
+  ],
+  "log_sha256": "757d938175b51cdd8456635e990e6f9b7f34aecb40dcc7c7a1ae22ea2aaae8ed",
+  "tasks": {
+    "user": "done",
+    "nlp_prepare": "done",
+    "policy": "done",
+    "governance_pre": "done",
+    "nlp": "done",
+    "kb": "done",
+    "mapping": "done",
+    "ml": "done",
+    "governance_release": "done",
+    "audit": "done",
+    "report": "done",
+    "deliver": "done"
+  },
+  "audit_log_entries": 16,
+  "cia": {
+    "confidentiality": [
+      {
+        "property": "C",
+        "agent": "user_interaction",
+        "control": "identifier redaction for storage",
+        "result": "no identifiers found"
+      },
+      {
+        "property": "C",
+        "agent": "governance",
+        "control": "HIPAA-MIN-NECESSARY (HIPAA Privacy Rule, 45 CFR 164.502(b))",
+        "result": "pass: no unnecessary fields"
+      },
+      {
+        "property": "C",
+        "agent": "governance",
+        "control": "HIPAA-DEIDENTIFY (HIPAA Privacy Rule, 45 CFR 164.514(b))",
+        "result": "pass: no direct identifiers found"
+      },
+      {
+        "property": "C",
+        "agent": "governance",
+        "control": "GDPR-CONSENT (GDPR Article 9(2)(a))",
+        "result": "pass: explicit consent given"
+      },
+      {
+        "property": "C",
+        "agent": "governance",
+        "control": "GDPR-PRINCIPLES (GDPR Article 5(1))",
+        "result": "pass: purpose 'educational_demonstration' is allowed"
+      },
+      {
+        "property": "C",
+        "agent": "knowledge_base",
+        "control": "least data",
+        "result": "received concepts and formulary only (no text, no prediction)"
+      },
+      {
+        "property": "C",
+        "agent": "blockchain",
+        "control": "on-chain data guard",
+        "result": "only ids, hashes, versions and rule results"
+      }
+    ],
+    "integrity": [
+      {
+        "property": "I",
+        "agent": "user_interaction",
+        "control": "input validation",
+        "result": "passed"
+      },
+      {
+        "property": "I",
+        "agent": "blockchain",
+        "control": "policy SHA-256 and version check",
+        "result": "v3 VERIFIED ON CHAIN"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "HIPAA-AUDIT (HIPAA Security Rule, 45 CFR 164.312(b))",
+        "result": "pass: decision recorded in stream 'governance_audit' when the node is available"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "GDPR-HUMAN-REVIEW (GDPR Article 22)",
+        "result": "pass: notice added to the report"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "JURISDICTION-FORMULARY (Project rule (DRAP register of registered products))",
+        "result": "pass: jurisdiction PK -> formulary 'pakistan_drap'"
+      },
+      {
+        "property": "I",
+        "agent": "feature_mapping",
+        "control": "517-feature validation",
+        "result": "517 names in schema order, values and statuses valid"
+      },
+      {
+        "property": "I",
+        "agent": "feature_mapping",
+        "control": "MIMIC file integrity",
+        "result": "mimic_biobert_517_mapped.csv OK, feature_mapping_report.csv OK, feature_schema_517.csv OK"
+      },
+      {
+        "property": "I",
+        "agent": "feature_mapping",
+        "control": "append-only CSV seal",
+        "result": "checked before, re-sealed after the append"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "medicine list comes from the formulary chosen by the policy",
+        "result": "pass"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "prediction was not used to choose medicines",
+        "result": "pass"
+      },
+      {
+        "property": "I",
+        "agent": "governance",
+        "control": "human review notice attached (GDPR Art. 22)",
+        "result": "pass"
+      },
+      {
+        "property": "I",
+        "agent": "blockchain",
+        "control": "audit read-back",
+        "result": "txid 17885b274ddbc3cc... hash matches"
+      }
+    ],
+    "availability": [
+      {
+        "property": "A",
+        "agent": "blockchain",
+        "control": "node readiness",
+        "result": "ready after 1 attempt(s)"
+      }
+    ]
+  },
+  "onchain_check": {
+    "processing_id": "PROC-CEF76E24606D",
+    "entries_sealed": 16,
+    "local_sha256": "d14ae363ec8912a6a40915be9c32382f46463cd27fc19dc36aa33cb17288418c",
+    "onchain_sha256": "d14ae363ec8912a6a40915be9c32382f46463cd27fc19dc36aa33cb17288418c",
+    "match": true
+  }
+}

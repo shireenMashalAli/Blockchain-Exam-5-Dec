@@ -1,0 +1,17 @@
+{
+  "_about": "Thresholds used by the Model Selection Agent (api/v2). Model eligibility and prediction confidence are separate. Every value can be overridden per request (field 'thresholds').",
+  "evaluate_on": "user_style_input",
+  "model_eligibility": {
+    "min_training_admissions_per_class": 5,
+    "min_accuracy_gain_over_baseline": 0.10,
+    "min_macro_precision": 0.25,
+    "min_macro_recall": 0.25,
+    "min_macro_f1": 0.25,
+    "min_share_of_classes_with_recall_above_zero": 0.5,
+    "max_cv_macro_f1_std": 0.15
+  },
+  "prediction_confidence": {
+    "min_top_score": 0.40,
+    "min_margin_to_second": 0.10
+  }
+}

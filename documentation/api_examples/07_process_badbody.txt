@@ -1,0 +1,9 @@
+POST https://localhost:8443/api/v1/process   role: clinician
+request body: {"text": "hi", "consent": "yes", "name": "Ali"}
+HTTP 400
+{
+  "error": {
+    "code": "invalid_request",
+    "message": "(root): Additional properties are not allowed ('name' was unexpected); text: 'hi' is too short; consent: 'yes' is not of type 'boolean'"
+  }
+}

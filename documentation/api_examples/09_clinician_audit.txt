@@ -1,0 +1,8 @@
+GET https://localhost:8443/api/v1/audit   role: clinician
+HTTP 403
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Role 'clinician' may not use 'read_audit'."
+  }
+}

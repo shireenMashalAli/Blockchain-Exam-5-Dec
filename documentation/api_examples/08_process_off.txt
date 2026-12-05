@@ -1,0 +1,111 @@
+POST https://localhost:8443/api/v1/process   role: clinician
+request body: {"text": "I have nausea, vomiting, cough and fever.", "governance": "off", "model": "rf"}
+HTTP 200
+{
+  "api_version": "1.0",
+  "processing_id": "PROC-25568BEB832F",
+  "status": "completed",
+  "governance_enabled": false,
+  "disclaimer": "AI-GENERATED EDUCATIONAL MEDICAL RECOMMENDATION — NOT A VALID CLINICAL PRESCRIPTION.",
+  "symptoms": [
+    "Nausea",
+    "Vomiting",
+    "Cough",
+    "Fever"
+  ],
+  "features": {
+    "dimension": 517,
+    "known": 4,
+    "not_mentioned": 513
+  },
+  "mimic_mapping": [
+    {
+      "entity": "Nausea",
+      "feature": "sym_nausea",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78701, 78702, R112",
+      "admissions": 5,
+      "status": "mapped"
+    },
+    {
+      "entity": "Vomiting",
+      "feature": "sym_vomiting",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78701, R112",
+      "admissions": 4,
+      "status": "mapped"
+    },
+    {
+      "entity": "Cough",
+      "feature": "sym_cough",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "none",
+      "admissions": 0,
+      "status": "no equivalent in this demo dataset"
+    },
+    {
+      "entity": "Fever",
+      "feature": "sym_fever",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78061, 78062, R5081, R5084, R509",
+      "admissions": 9,
+      "status": "mapped"
+    }
+  ],
+  "mapping_failures": [
+    {
+      "entity": "Cough",
+      "reason": "no equivalent in this demo dataset"
+    }
+  ],
+  "prediction": {
+    "model": "Random Forest",
+    "group": "Other",
+    "confidence_uncalibrated": 0.3496,
+    "test_accuracy": 0.5072,
+    "baseline_accuracy": 0.3623,
+    "reliability": "LOW - the model has only a few of its 517 inputs and was trained on 275 hospital admissions"
+  },
+  "per_model": {
+    "rf": {
+      "group": "Other",
+      "confidence_uncalibrated": 0.3496
+    }
+  },
+  "jurisdiction": "none (international reference)",
+  "medicines": [
+    {
+      "generic_name": "Acetaminophen",
+      "for_symptoms": [
+        "Fever"
+      ],
+      "products": [
+        {
+          "brand": "TYLENOL 8 HR ARTHRITIS PAIN",
+          "registration_no": "NDC 50580-575",
+          "registration_status": "Label published by FDA",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391963c-022d-1433-e063-6294a90aac90"
+        },
+        {
+          "brand": "Tylenol Extra Strength",
+          "registration_no": "NDC 50580-937",
+          "registration_status": "Label published by FDA",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891"
+        },
+        {
+          "brand": "Green Guard Maximum Non-Aspirin",
+          "registration_no": "NDC 47682-009",
+          "registration_status": "Label published by FDA",
+          "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30f77d4d-839e-4d96-9f24-0254e6a47b81"
+        }
+      ]
+    },
+    {
+      "generic_name": "Ibuprofen",
+      "for_symptoms": [
+        "Fever"
+      ],
+      "products": [
+        {
+          "brand": "ADVIL",
+          "registration_no":

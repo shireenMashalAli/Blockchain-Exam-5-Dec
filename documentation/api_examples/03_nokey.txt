@@ -1,0 +1,9 @@
+POST https://localhost:8443/api/v1/process   role: none
+request body: {"text": "I have a fever", "consent": true}
+HTTP 401
+{
+  "error": {
+    "code": "authentication_required",
+    "message": "Send your API key in the X-API-Key header."
+  }
+}

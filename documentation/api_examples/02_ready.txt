@@ -1,0 +1,44 @@
+GET https://localhost:8443/api/v1/health/ready   role: none
+HTTP 200
+{
+  "status": "ready",
+  "checked_at": "2026-12-05T05:16:21+00:00",
+  "checks": [
+    {
+      "name": "multichain_node",
+      "ok": true,
+      "critical": false,
+      "detail": "Node ready - chain medgovchain, block 418, RPC port 4382"
+    },
+    {
+      "name": "governance_policy",
+      "ok": true,
+      "critical": false,
+      "detail": "v3 - VERIFIED ON CHAIN"
+    },
+    {
+      "name": "biobert_files",
+      "ok": true,
+      "critical": true,
+      "detail": "BioBERT v1.1 files present"
+    },
+    {
+      "name": "ml_models",
+      "ok": true,
+      "critical": true,
+      "detail": "rf, svm, gb present"
+    },
+    {
+      "name": "knowledge_bases",
+      "ok": true,
+      "critical": true,
+      "detail": "pakistan_drap: ready, international_openfda: ready"
+    },
+    {
+      "name": "file_integrity",
+      "ok": true,
+      "critical": true,
+      "detail": "all protected files match the manifest"
+    }
+  ]
+}

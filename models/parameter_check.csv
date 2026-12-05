@@ -1,0 +1,17 @@
+model,parameters,f1_macro_mean,f1_macro_std,clearly_better_than_brief
+Random Forest,brief,0.3836,0.1049,False
+Random Forest,{'max_depth': 5},0.4187,0.0639,False
+Random Forest,{'max_depth': None},0.3811,0.0789,False
+Random Forest,{'min_samples_leaf': 3},0.3982,0.0907,False
+Random Forest,{'n_estimators': 500},0.4249,0.0729,False
+SVM,brief,0.2358,0.0578,False
+SVM,{'C': 0.3},0.1067,0.0007,False
+SVM,{'C': 3.0},0.3104,0.0271,True
+SVM,{'C': 10.0},0.3165,0.0431,True
+SVM,"{'C': 1.0, 'gamma': 0.01}",0.1067,0.0007,False
+SVM,"{'C': 10.0, 'gamma': 0.01}",0.3131,0.0759,True
+Gradient Boosting,brief,0.446,0.0617,False
+Gradient Boosting,{'n_estimators': 50},0.4159,0.0783,False
+Gradient Boosting,{'n_estimators': 300},0.4519,0.0654,False
+Gradient Boosting,{'learning_rate': 0.05},0.4387,0.0862,False
+Gradient Boosting,{'max_depth': 2},0.4438,0.0608,False

@@ -1,0 +1,8 @@
+POST https://localhost:8443/api/v1/policy/publish   role: auditor
+HTTP 403
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Role 'auditor' may not use 'publish_policy'."
+  }
+}

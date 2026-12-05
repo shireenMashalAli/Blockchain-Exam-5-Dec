@@ -1,0 +1,11 @@
+POST https://localhost:8443/api/v1/chat   role: clinician
+request body: {"message": "I have a fever and a headache"}
+HTTP 200
+{
+  "api_version": "1.0",
+  "session_id": "SES-28C5131A50164292",
+  "reply": "Before I read this, do you agree that your health information is processed for this educational demonstration? Please answer **yes** or **no**.\n\nIf this is an emergency, do not wait for me: call your local emergency number now (in Pakistan: Rescue 1122 where available).",
+  "mode": "on",
+  "processing_id": null,
+  "status": "waiting_for_input"
+}

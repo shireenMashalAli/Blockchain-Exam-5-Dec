@@ -1,0 +1,108 @@
+POST https://localhost:8443/api/v1/process   role: clinician
+request body: {"text": "I have a fever"}
+HTTP 200
+{
+  "api_version": "1.0",
+  "processing_id": "PROC-10BEB622F11C",
+  "status": "blocked",
+  "governance_enabled": true,
+  "disclaimer": "AI-GENERATED EDUCATIONAL MEDICAL RECOMMENDATION — NOT A VALID CLINICAL PRESCRIPTION.",
+  "governance": {
+    "policy_version": 3,
+    "policy_hash": "cc921dcd54ceafe09324c61605c45231cab657bee71b110cfb29aea20c10a014",
+    "verification": "VERIFIED ON CHAIN",
+    "policy_txid": "6c5c4ef5ab5355fca7a4d13965cae80ca04289e8bdbd93c3b330fbd800a5db92",
+    "audit_txid": "5805b080b4eda5b4ff3c5e704fefe61244414f089d93cb786aae10c9fe87e4ae",
+    "audit_verified_on_chain": true,
+    "rules": {
+      "HIPAA-MIN-NECESSARY": "pass",
+      "HIPAA-DEIDENTIFY": "pass",
+      "HIPAA-AUDIT": "pass",
+      "GDPR-CONSENT": "BLOCK",
+      "GDPR-PRINCIPLES": "pass",
+      "GDPR-HUMAN-REVIEW": "pass",
+      "JURISDICTION-FORMULARY": "pass"
+    }
+  },
+  "block_reason": "GDPR Article 9(2)(a): explicit consent missing",
+  "agents": [
+    {
+      "agent": "1. User Interaction Agent",
+      "status": "completed",
+      "detail": "request validated, session PROC-10BEB622F11C",
+      "ms": 1
+    },
+    {
+      "agent": "2. Biomedical NLP Agent",
+      "status": "completed",
+      "detail": "BioBERT v1.1 and NER layer loaded",
+      "ms": 2
+    },
+    {
+      "agent": "6. Blockchain Agent",
+      "status": "completed",
+      "detail": "policy v3 - VERIFIED ON CHAIN",
+      "ms": 96
+    },
+    {
+      "agent": "5. Governance Agent",
+      "status": "completed",
+      "detail": "BLOCKED: GDPR Article 9(2)(a): explicit consent missing",
+      "ms": 2
+    },
+    {
+      "agent": "2. Biomedical NLP Agent",
+      "status": "skipped",
+      "detail": "skipped - request blocked by the governance rules",
+      "ms": 0
+    },
+    {
+      "agent": "3. Clinical Feature Mapping Agent",
+      "status": "skipped",
+      "detail": "skipped - request blocked by the governance rules",
+      "ms": 0
+    },
+    {
+      "agent": "4. Machine Learning Agent",
+      "status": "skipped",
+      "detail": "skipped - request blocked by the governance rules",
+      "ms": 0
+    },
+    {
+      "agent": "7. Medical Knowledge Base Agent",
+      "status": "skipped",
+      "detail": "skipped - request blocked by the governance rules",
+      "ms": 0
+    },
+    {
+      "agent": "5. Governance Agent",
+      "status": "skipped",
+      "detail": "skipped - request blocked by the governance rules",
+      "ms": 0
+    },
+    {
+      "agent": "6. Blockchain Agent",
+      "status": "completed",
+      "detail": "audit entry 5805b080b4eda5b4... read back: True",
+      "ms": 129
+    },
+    {
+      "agent": "8. Final Reporting Agent",
+      "status": "completed",
+      "detail": "report prepared (blocked)",
+      "ms": 2
+    },
+    {
+      "agent": "1. User Interaction Agent",
+      "status": "completed",
+      "detail": "result returned to the user",
+      "ms": 1
+    }
+  ],
+  "collaboration_log_sha256": "0854b9a94e0c703d82423da39ea989f6ba4357f242f1e7b583a49f70e34fa1a9",
+  "cia": {
+    "confidentiality": 6,
+    "integrity": 6,
+    "availability": 1
+  }
+}

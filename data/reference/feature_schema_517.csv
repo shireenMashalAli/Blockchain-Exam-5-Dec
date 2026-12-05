@@ -1,0 +1,518 @@
+feature_id,feature_name,block,definition,source_table,source_column,mapping_logic
+F001,age,demographic,Age in years,patients,anchor_age,numeric value
+F002,gender_female,demographic,Gender recorded as F,patients,gender,F -> 1
+F003,gender_male,demographic,Gender recorded as M,patients,gender,M -> 1
+F004,sym_nausea,symptom,Nausea,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78701/78702; ICD-10 prefix R110/R112
+F005,sym_vomiting,symptom,Vomiting,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78701/78703; ICD-10 prefix R111/R112
+F006,sym_fever,symptom,Fever,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78060/78061/78062/78063; ICD-10 prefix R50
+F007,sym_cough,symptom,Cough,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7862; ICD-10 prefix R05
+F008,sym_chest_pain,symptom,Chest pain,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7865; ICD-10 prefix R071/R072/R078/R079
+F009,sym_dyspnea,symptom,Shortness of breath,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78605/78609/78602; ICD-10 prefix R060
+F010,sym_wheezing,symptom,Wheezing,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78607; ICD-10 prefix R062
+F011,sym_headache,symptom,Headache,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7840; ICD-10 prefix R51
+F012,sym_dizziness,symptom,Dizziness,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7804; ICD-10 prefix R42
+F013,sym_syncope,symptom,Fainting,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7802; ICD-10 prefix R55
+F014,sym_fatigue,symptom,Fatigue,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7807; ICD-10 prefix R53
+F015,sym_abdominal_pain,symptom,Abdominal pain,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7890; ICD-10 prefix R10
+F016,sym_diarrhea,symptom,Diarrhoea,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78791; ICD-10 prefix R197
+F017,sym_constipation,symptom,Constipation,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 5640; ICD-10 prefix K590
+F018,sym_heartburn,symptom,Heartburn,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7871; ICD-10 prefix R12
+F019,sym_dysphagia,symptom,Difficulty swallowing,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7872; ICD-10 prefix R131
+F020,sym_appetite_loss,symptom,Loss of appetite,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7830; ICD-10 prefix R630
+F021,sym_weight_loss,symptom,Weight loss,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78321; ICD-10 prefix R634
+F022,sym_palpitations,symptom,Palpitations,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7851; ICD-10 prefix R002
+F023,sym_tachycardia,symptom,Rapid heartbeat,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7850; ICD-10 prefix R000
+F024,sym_edema,symptom,Swelling (oedema),diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7823; ICD-10 prefix R60
+F025,sym_confusion,symptom,Confusion / altered mental state,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78097/2982; ICD-10 prefix R410/R4182
+F026,sym_seizure,symptom,Seizure,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7803; ICD-10 prefix R56
+F027,sym_insomnia,symptom,Insomnia,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78052; ICD-10 prefix G470
+F028,sym_sore_throat,symptom,Sore throat,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7841/462; ICD-10 prefix R070/J029
+F029,sym_runny_nose,symptom,Runny or blocked nose,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 47819; ICD-10 prefix R0981/J3489
+F030,sym_epistaxis,symptom,Nosebleed,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7847; ICD-10 prefix R040
+F031,sym_hemoptysis,symptom,Coughing blood,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7863; ICD-10 prefix R042
+F032,sym_hematemesis,symptom,Vomiting blood,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 5780; ICD-10 prefix K920
+F033,sym_melena,symptom,Blood in stool / black stool,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 5781/5693; ICD-10 prefix K921/K625
+F034,sym_hematuria,symptom,Blood in urine,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 5997; ICD-10 prefix R31
+F035,sym_dysuria,symptom,Painful urination,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7881; ICD-10 prefix R300
+F036,sym_urinary_retention,symptom,Urinary retention,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7882; ICD-10 prefix R33
+F037,sym_urinary_incontinence,symptom,Urinary incontinence,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7883; ICD-10 prefix R32/N394
+F038,sym_urinary_frequency,symptom,Frequent urination,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78841/78842; ICD-10 prefix R350/R358
+F039,sym_rash,symptom,Skin rash,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7821; ICD-10 prefix R21
+F040,sym_itching,symptom,Itching,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 698/708; ICD-10 prefix L29/L50
+F041,sym_jaundice,symptom,Jaundice,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7824; ICD-10 prefix R17
+F042,sym_back_pain,symptom,Back pain,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7245/7242; ICD-10 prefix M545/M549
+F043,sym_joint_pain,symptom,Joint pain,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7194; ICD-10 prefix M255
+F044,sym_muscle_pain,symptom,Muscle pain,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7291; ICD-10 prefix M791
+F045,sym_weakness,symptom,General weakness,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 72887; ICD-10 prefix M6281/R531
+F046,sym_numbness,symptom,Numbness or tingling,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7820; ICD-10 prefix R20
+F047,sym_speech_difficulty,symptom,Speech difficulty,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7843/78451; ICD-10 prefix R470/R4781
+F048,sym_blurred_vision,symptom,Blurred or lost vision,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 3688/3682/3689; ICD-10 prefix H538/H532/H547
+F049,sym_chills,symptom,Chills,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 78064; ICD-10 prefix R6883
+F050,sym_sweating,symptom,Excessive sweating,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7808; ICD-10 prefix R61
+F051,sym_neck_stiffness,symptom,Stiff neck,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7235; ICD-10 prefix M436/R291
+F052,sym_anxiety,symptom,Anxiety,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 3000; ICD-10 prefix F41
+F053,sym_suicidal_ideation,symptom,Suicidal thoughts,diagnoses_icd,icd_code + icd_version,ICD-9 prefix V6284; ICD-10 prefix R45851
+F054,cond_diabetes,condition,Diabetes mellitus,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 250; ICD-10 prefix E10/E11/E13
+F055,cond_hypertension,condition,Hypertension,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 401/402/403/404; ICD-10 prefix I10/I11/I12/I13
+F056,cond_ckd,condition,Chronic kidney disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 585; ICD-10 prefix N18
+F057,cond_heart_failure,condition,Heart failure,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 428; ICD-10 prefix I50
+F058,cond_ischemic_heart,condition,Ischaemic heart disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 410/411/412/413/414; ICD-10 prefix I20/I21/I22/I24/I25
+F059,cond_arrhythmia,condition,Atrial fibrillation / arrhythmia,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 427; ICD-10 prefix I47/I48/I49/I4581
+F060,cond_asthma,condition,Asthma,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 493; ICD-10 prefix J45
+F061,cond_copd,condition,COPD,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 491/492/496; ICD-10 prefix J41/J42/J43/J44
+F062,cond_liver_disease,condition,Chronic liver disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 571/0704/0705; ICD-10 prefix K70/K72/K73/K74/K76/B18
+F063,cond_peptic_ulcer,condition,Peptic ulcer / GI bleed history,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 531/532/533; ICD-10 prefix K25/K26/K27
+F064,cond_gerd,condition,Gastro-oesophageal reflux disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 53081/53011; ICD-10 prefix K21
+F065,cond_stroke,condition,Stroke / cerebrovascular disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 430/431/432/433/434/436/438; ICD-10 prefix I60/I61/I62/I63/I69
+F066,cond_epilepsy,condition,Epilepsy,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 345; ICD-10 prefix G40
+F067,cond_parkinson,condition,Parkinson's disease,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 332; ICD-10 prefix G20
+F068,cond_dementia,condition,Dementia,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 290/2941/2942/3310; ICD-10 prefix F01/F02/F03/G30
+F069,cond_depression,condition,Depression,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 311/2962/2963; ICD-10 prefix F32/F33
+F070,cond_hypothyroid,condition,Hypothyroidism,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 244; ICD-10 prefix E03
+F071,cond_hyperlipidemia,condition,High cholesterol,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 272; ICD-10 prefix E78
+F072,cond_obesity,condition,Obesity,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 2780; ICD-10 prefix E66
+F073,cond_anemia,condition,Anaemia,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 280/281/283/285; ICD-10 prefix D50/D51/D53/D62/D63/D64
+F074,cond_cancer,condition,Cancer,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 14/15/16/17/18/190/191/192/193/194/195/196/197/198/199/20; ICD-10 prefix C
+F075,cond_hiv,condition,HIV,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 042/V08; ICD-10 prefix B20/Z21
+F076,cond_tobacco,condition,Tobacco use,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 3051/V1582; ICD-10 prefix F17/Z87891/Z720
+F077,cond_alcohol,condition,Alcohol use disorder,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 303/3050; ICD-10 prefix F10
+F078,cond_anticoagulant,condition,Long-term blood thinner use,diagnoses_icd,icd_code + icd_version,ICD-9 prefix V5861; ICD-10 prefix Z7901
+F079,cond_osteoporosis,condition,Osteoporosis,diagnoses_icd,icd_code + icd_version,ICD-9 prefix 7330; ICD-10 prefix M80/M81
+F080,cond_pregnancy,condition,Pregnancy,diagnoses_icd,icd_code + icd_version,ICD-9 prefix V22/V23/63/64/65/66/67; ICD-10 prefix O/Z33/Z34/Z3A
+F081,icd9_276,icd_category,"ICD9 category 276, e.g. Hyposmolality and/or hyponatremia",diagnoses_icd,icd_code + icd_version,first 3 characters = 276
+F082,icd9_V45,icd_category,"ICD9 category V45, e.g. Percutaneous transluminal coronary angioplasty status",diagnoses_icd,icd_code + icd_version,first 3 characters = V45
+F083,icd10_Z79,icd_category,"ICD10 category Z79, e.g. Long term (current) use of insulin",diagnoses_icd,icd_code + icd_version,first 3 characters = Z79
+F084,icd10_Y92,icd_category,"ICD10 category Y92, e.g. Patient room in hospital as the place of occurrence of the external cause",diagnoses_icd,icd_code + icd_version,first 3 characters = Y92
+F085,icd9_584,icd_category,"ICD9 category 584, e.g. Acute kidney failure, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 584
+F086,icd9_V58,icd_category,"ICD9 category V58, e.g. Long-term (current) use of insulin",diagnoses_icd,icd_code + icd_version,first 3 characters = V58
+F087,icd9_E849,icd_category,"ICD9 category E849, e.g. Accidents occurring in residential institution",diagnoses_icd,icd_code + icd_version,first 4 characters = E849
+F088,icd9_V10,icd_category,"ICD9 category V10, e.g. Personal history of malignant neoplasm of breast",diagnoses_icd,icd_code + icd_version,first 3 characters = V10
+F089,icd10_E87,icd_category,"ICD10 category E87, e.g. Hypo-osmolality and hyponatremia",diagnoses_icd,icd_code + icd_version,first 3 characters = E87
+F090,icd10_N17,icd_category,"ICD10 category N17, e.g. Acute kidney failure, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = N17
+F091,icd9_518,icd_category,"ICD9 category 518, e.g. Acute respiratory failure",diagnoses_icd,icd_code + icd_version,first 3 characters = 518
+F092,icd10_Z68,icd_category,"ICD10 category Z68, e.g. Body mass index [BMI] 40.0-44.9, adult",diagnoses_icd,icd_code + icd_version,first 3 characters = Z68
+F093,icd10_J96,icd_category,"ICD10 category J96, e.g. Acute respiratory failure with hypoxia",diagnoses_icd,icd_code + icd_version,first 3 characters = J96
+F094,icd9_041,icd_category,"ICD9 category 041, e.g. Other and unspecified Escherichia coli [E. coli]",diagnoses_icd,icd_code + icd_version,first 3 characters = 041
+F095,icd9_599,icd_category,"ICD9 category 599, e.g. Urinary tract infection, site not specified",diagnoses_icd,icd_code + icd_version,first 3 characters = 599
+F096,icd9_V12,icd_category,"ICD9 category V12, e.g. Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",diagnoses_icd,icd_code + icd_version,first 3 characters = V12
+F097,icd9_790,icd_category,"ICD9 category 790, e.g. Nonspecific elevation of levels of transaminase or lactic acid dehydrogenase [LDH]",diagnoses_icd,icd_code + icd_version,first 3 characters = 790
+F098,icd9_V49,icd_category,"ICD9 category V49, e.g. Do not resuscitate status",diagnoses_icd,icd_code + icd_version,first 3 characters = V49
+F099,icd9_348,icd_category,"ICD9 category 348, e.g. Encephalopathy, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 348
+F100,icd10_I95,icd_category,"ICD10 category I95, e.g. Hypotension, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = I95
+F101,icd10_Z66,icd_category,"ICD10 category Z66, e.g. Do not resuscitate",diagnoses_icd,icd_code + icd_version,first 3 characters = Z66
+F102,icd10_Z85,icd_category,"ICD10 category Z85, e.g. Personal history of malignant neoplasm of breast",diagnoses_icd,icd_code + icd_version,first 3 characters = Z85
+F103,icd10_Z95,icd_category,"ICD10 category Z95, e.g. Presence of coronary angioplasty implant and graft",diagnoses_icd,icd_code + icd_version,first 3 characters = Z95
+F104,icd9_458,icd_category,"ICD9 category 458, e.g. Hypotension, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 458
+F105,icd9_995,icd_category,"ICD9 category 995, e.g. Severe sepsis",diagnoses_icd,icd_code + icd_version,first 3 characters = 995
+F106,icd9_V85,icd_category,"ICD9 category V85, e.g. Body Mass Index 32.0-32.9, adult",diagnoses_icd,icd_code + icd_version,first 3 characters = V85
+F107,icd10_D69,icd_category,"ICD10 category D69, e.g. Thrombocytopenia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D69
+F108,icd9_287,icd_category,"ICD9 category 287, e.g. Thrombocytopenia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 287
+F109,icd9_338,icd_category,"ICD9 category 338, e.g. Other chronic pain",diagnoses_icd,icd_code + icd_version,first 3 characters = 338
+F110,icd10_N39,icd_category,"ICD10 category N39, e.g. Urinary tract infection, site not specified",diagnoses_icd,icd_code + icd_version,first 3 characters = N39
+F111,icd9_E879,icd_category,"ICD9 category E879, e.g. Other specified procedures as the cause of abnormal reaction of patient, or of later complication, without mention of misadventure at time of procedure",diagnoses_icd,icd_code + icd_version,first 4 characters = E879
+F112,icd10_B96,icd_category,"ICD10 category B96, e.g. Other specified bacterial agents as the cause of diseases classified elsewhere",diagnoses_icd,icd_code + icd_version,first 3 characters = B96
+F113,icd10_I27,icd_category,"ICD10 category I27, e.g. Pulmonary hypertension, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = I27
+F114,icd10_Z51,icd_category,"ICD10 category Z51, e.g. Encounter for palliative care",diagnoses_icd,icd_code + icd_version,first 3 characters = Z51
+F115,icd10_Z86,icd_category,"ICD10 category Z86, e.g. Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",diagnoses_icd,icd_code + icd_version,first 3 characters = Z86
+F116,icd9_112,icd_category,"ICD9 category 112, e.g. Candidiasis of mouth",diagnoses_icd,icd_code + icd_version,first 3 characters = 112
+F117,icd9_998,icd_category,"ICD9 category 998, e.g. Hemorrhage complicating a procedure",diagnoses_icd,icd_code + icd_version,first 3 characters = 998
+F118,icd9_E878,icd_category,"ICD9 category E878, e.g. Surgical operation with anastomosis, bypass, or graft, with natural or artificial tissues used as implant causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation",diagnoses_icd,icd_code + icd_version,first 4 characters = E878
+F119,icd9_V15,icd_category,"ICD9 category V15, e.g. Personal history of noncompliance with medical treatment, presenting hazards to health",diagnoses_icd,icd_code + icd_version,first 3 characters = V15
+F120,icd10_D68,icd_category,"ICD10 category D68, e.g. Coagulation defect, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D68
+F121,icd10_G89,icd_category,"ICD10 category G89, e.g. Other chronic pain",diagnoses_icd,icd_code + icd_version,first 3 characters = G89
+F122,icd10_R57,icd_category,"ICD10 category R57, e.g. Cardiogenic shock",diagnoses_icd,icd_code + icd_version,first 3 characters = R57
+F123,icd10_R65,icd_category,"ICD10 category R65, e.g. Severe sepsis with septic shock",diagnoses_icd,icd_code + icd_version,first 3 characters = R65
+F124,icd10_Y84,icd_category,"ICD10 category Y84, e.g. Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",diagnoses_icd,icd_code + icd_version,first 3 characters = Y84
+F125,icd10_Z87,icd_category,"ICD10 category Z87, e.g. Personal history of traumatic brain injury",diagnoses_icd,icd_code + icd_version,first 3 characters = Z87
+F126,icd10_Z91,icd_category,"ICD10 category Z91, e.g. History of falling",diagnoses_icd,icd_code + icd_version,first 3 characters = Z91
+F127,icd9_288,icd_category,"ICD9 category 288, e.g. Leukocytosis, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 288
+F128,icd9_511,icd_category,"ICD9 category 511, e.g. Unspecified pleural effusion",diagnoses_icd,icd_code + icd_version,first 3 characters = 511
+F129,icd9_789,icd_category,"ICD9 category 789, e.g. Other ascites",diagnoses_icd,icd_code + icd_version,first 3 characters = 789
+F130,icd9_799,icd_category,"ICD9 category 799, e.g. Hypoxemia",diagnoses_icd,icd_code + icd_version,first 3 characters = 799
+F131,icd9_V87,icd_category,"ICD9 category V87, e.g. Personal history of antineoplastic chemotherapy",diagnoses_icd,icd_code + icd_version,first 3 characters = V87
+F132,icd10_G93,icd_category,"ICD10 category G93, e.g. Encephalopathy, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = G93
+F133,icd10_J95,icd_category,"ICD10 category J95, e.g. Ventilator associated pneumonia",diagnoses_icd,icd_code + icd_version,first 3 characters = J95
+F134,icd10_J98,icd_category,"ICD10 category J98, e.g. Atelectasis",diagnoses_icd,icd_code + icd_version,first 3 characters = J98
+F135,icd10_M10,icd_category,"ICD10 category M10, e.g. Gout, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = M10
+F136,icd10_T45,icd_category,"ICD10 category T45, e.g. Adverse effect of anticoagulants, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T45
+F137,icd10_Y83,icd_category,"ICD10 category Y83, e.g. Surgical operation with anastomosis, bypass or graft as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure",diagnoses_icd,icd_code + icd_version,first 3 characters = Y83
+F138,icd10_Z78,icd_category,"ICD10 category Z78, e.g. Physical restraint status",diagnoses_icd,icd_code + icd_version,first 3 characters = Z78
+F139,icd9_274,icd_category,"ICD9 category 274, e.g. Gout, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 274
+F140,icd9_785,icd_category,"ICD9 category 785, e.g. Septic shock",diagnoses_icd,icd_code + icd_version,first 3 characters = 785
+F141,icd9_997,icd_category,"ICD9 category 997, e.g. Cardiac complications, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = 997
+F142,icd9_E888,icd_category,"ICD9 category E888, e.g. Unspecified fall",diagnoses_icd,icd_code + icd_version,first 4 characters = E888
+F143,icd9_V70,icd_category,"ICD9 category V70, e.g. Examination of participant in clinical trial",diagnoses_icd,icd_code + icd_version,first 3 characters = V70
+F144,icd10_A41,icd_category,"ICD10 category A41, e.g. Sepsis, unspecified organism",diagnoses_icd,icd_code + icd_version,first 3 characters = A41
+F145,icd10_B95,icd_category,"ICD10 category B95, e.g. Other streptococcus as the cause of diseases classified elsewhere",diagnoses_icd,icd_code + icd_version,first 3 characters = B95
+F146,icd10_G47,icd_category,"ICD10 category G47, e.g. Obstructive sleep apnea (adult) (pediatric)",diagnoses_icd,icd_code + icd_version,first 3 characters = G47
+F147,icd10_I34,icd_category,"ICD10 category I34, e.g. Nonrheumatic mitral (valve) insufficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = I34
+F148,icd10_I82,icd_category,"ICD10 category I82, e.g. Acute embolism and thrombosis of left femoral vein",diagnoses_icd,icd_code + icd_version,first 3 characters = I82
+F149,icd10_Z99,icd_category,"ICD10 category Z99, e.g. Dependence on renal dialysis",diagnoses_icd,icd_code + icd_version,first 3 characters = Z99
+F150,icd9_424,icd_category,"ICD9 category 424, e.g. Mitral valve disorders",diagnoses_icd,icd_code + icd_version,first 3 characters = 424
+F151,icd9_482,icd_category,"ICD9 category 482, e.g. Pneumonia due to Klebsiella pneumoniae",diagnoses_icd,icd_code + icd_version,first 3 characters = 482
+F152,icd9_486,icd_category,"ICD9 category 486, e.g. Pneumonia, organism unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 486
+F153,icd9_560,icd_category,"ICD9 category 560, e.g. Paralytic ileus",diagnoses_icd,icd_code + icd_version,first 3 characters = 560
+F154,icd9_682,icd_category,"ICD9 category 682, e.g. Cellulitis and abscess of trunk",diagnoses_icd,icd_code + icd_version,first 3 characters = 682
+F155,icd9_V43,icd_category,"ICD9 category V43, e.g. Knee joint replacement",diagnoses_icd,icd_code + icd_version,first 3 characters = V43
+F156,icd10_E86,icd_category,"ICD10 category E86, e.g. Dehydration",diagnoses_icd,icd_code + icd_version,first 3 characters = E86
+F157,icd10_J18,icd_category,"ICD10 category J18, e.g. Pneumonia, unspecified organism",diagnoses_icd,icd_code + icd_version,first 3 characters = J18
+F158,icd10_R09,icd_category,"ICD10 category R09, e.g. Hypoxemia",diagnoses_icd,icd_code + icd_version,first 3 characters = R09
+F159,icd10_R74,icd_category,"ICD10 category R74, e.g. Abnormal levels of other serum enzymes",diagnoses_icd,icd_code + icd_version,first 3 characters = R74
+F160,icd10_T81,icd_category,"ICD10 category T81, e.g. Other postprocedural shock, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T81
+F161,icd10_Z23,icd_category,"ICD10 category Z23, e.g. Encounter for immunization",diagnoses_icd,icd_code + icd_version,first 3 characters = Z23
+F162,icd10_Z82,icd_category,"ICD10 category Z82, e.g. Family history of ischemic heart disease and other diseases of the circulatory system",diagnoses_icd,icd_code + icd_version,first 3 characters = Z82
+F163,icd9_008,icd_category,"ICD9 category 008, e.g. Intestinal infection due to Clostridium difficile",diagnoses_icd,icd_code + icd_version,first 3 characters = 008
+F164,icd9_263,icd_category,"ICD9 category 263, e.g. Unspecified protein-calorie malnutrition",diagnoses_icd,icd_code + icd_version,first 3 characters = 263
+F165,icd9_275,icd_category,"ICD9 category 275, e.g. Disorders of magnesium metabolism",diagnoses_icd,icd_code + icd_version,first 3 characters = 275
+F166,icd9_293,icd_category,"ICD9 category 293, e.g. Delirium due to conditions classified elsewhere",diagnoses_icd,icd_code + icd_version,first 3 characters = 293
+F167,icd9_443,icd_category,"ICD9 category 443, e.g. Peripheral vascular disease, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 443
+F168,icd9_530,icd_category,"ICD9 category 530, e.g. Barrett's esophagus",diagnoses_icd,icd_code + icd_version,first 3 characters = 530
+F169,icd9_553,icd_category,"ICD9 category 553, e.g. Diaphragmatic hernia without mention of obstruction or gangrene",diagnoses_icd,icd_code + icd_version,first 3 characters = 553
+F170,icd9_562,icd_category,"ICD9 category 562, e.g. Diverticulosis of colon (without mention of hemorrhage)",diagnoses_icd,icd_code + icd_version,first 3 characters = 562
+F171,icd9_715,icd_category,"ICD9 category 715, e.g. Osteoarthrosis, unspecified whether generalized or localized, lower leg",diagnoses_icd,icd_code + icd_version,first 3 characters = 715
+F172,icd9_716,icd_category,"ICD9 category 716, e.g. Arthropathy, unspecified, site unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 716
+F173,icd9_780,icd_category,"ICD9 category 780, e.g. Other alteration of consciousness",diagnoses_icd,icd_code + icd_version,first 3 characters = 780
+F174,icd10_E43,icd_category,"ICD10 category E43, e.g. Unspecified severe protein-calorie malnutrition",diagnoses_icd,icd_code + icd_version,first 3 characters = E43
+F175,icd10_E83,icd_category,"ICD10 category E83, e.g. Other disorders of phosphorus metabolism",diagnoses_icd,icd_code + icd_version,first 3 characters = E83
+F176,icd10_E88,icd_category,"ICD10 category E88, e.g. Tumor lysis syndrome",diagnoses_icd,icd_code + icd_version,first 3 characters = E88
+F177,icd10_F39,icd_category,"ICD10 category F39, e.g. Unspecified mood [affective] disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = F39
+F178,icd10_F43,icd_category,"ICD10 category F43, e.g. Post-traumatic stress disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = F43
+F179,icd10_I97,icd_category,"ICD10 category I97, e.g. Other postprocedural complications and disorders of the circulatory system, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = I97
+F180,icd10_J69,icd_category,"ICD10 category J69, e.g. Pneumonitis due to inhalation of food and vomit",diagnoses_icd,icd_code + icd_version,first 3 characters = J69
+F181,icd10_J81,icd_category,"ICD10 category J81, e.g. Chronic pulmonary edema",diagnoses_icd,icd_code + icd_version,first 3 characters = J81
+F182,icd10_J90,icd_category,"ICD10 category J90, e.g. Pleural effusion, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = J90
+F183,icd10_L03,icd_category,"ICD10 category L03, e.g. Cellulitis of left lower limb",diagnoses_icd,icd_code + icd_version,first 3 characters = L03
+F184,icd10_M79,icd_category,"ICD10 category M79, e.g. Nontraumatic hematoma of soft tissue",diagnoses_icd,icd_code + icd_version,first 3 characters = M79
+F185,icd10_S22,icd_category,"ICD10 category S22, e.g. Unspecified fracture of T7-T8 vertebra, initial encounter for closed fracture",diagnoses_icd,icd_code + icd_version,first 3 characters = S22
+F186,icd10_T50,icd_category,"ICD10 category T50, e.g. Adverse effect of loop [high-ceiling] diuretics, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T50
+F187,icd10_W18,icd_category,"ICD10 category W18, e.g. Fall on same level, unspecified, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = W18
+F188,icd9_286,icd_category,"ICD9 category 286, e.g. Defibrination syndrome",diagnoses_icd,icd_code + icd_version,first 3 characters = 286
+F189,icd9_327,icd_category,"ICD9 category 327, e.g. Obstructive sleep apnea (adult)(pediatric)",diagnoses_icd,icd_code + icd_version,first 3 characters = 327
+F190,icd9_346,icd_category,"ICD9 category 346, e.g. Migraine, unspecified, without mention of intractable migraine without mention of status migrainosus",diagnoses_icd,icd_code + icd_version,first 3 characters = 346
+F191,icd9_416,icd_category,"ICD9 category 416, e.g. Other chronic pulmonary heart diseases",diagnoses_icd,icd_code + icd_version,first 3 characters = 416
+F192,icd9_425,icd_category,"ICD9 category 425, e.g. Other primary cardiomyopathies",diagnoses_icd,icd_code + icd_version,first 3 characters = 425
+F193,icd9_426,icd_category,"ICD9 category 426, e.g. Mobitz (type) II atrioventricular block",diagnoses_icd,icd_code + icd_version,first 3 characters = 426
+F194,icd9_459,icd_category,"ICD9 category 459, e.g. Venous (peripheral) insufficiency, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 459
+F195,icd9_507,icd_category,"ICD9 category 507, e.g. Pneumonitis due to inhalation of food or vomitus",diagnoses_icd,icd_code + icd_version,first 3 characters = 507
+F196,icd9_535,icd_category,"ICD9 category 535, e.g. Unspecified gastritis and gastroduodenitis, without mention of hemorrhage",diagnoses_icd,icd_code + icd_version,first 3 characters = 535
+F197,icd9_557,icd_category,"ICD9 category 557, e.g. Unspecified vascular insufficiency of intestine",diagnoses_icd,icd_code + icd_version,first 3 characters = 557
+F198,icd9_568,icd_category,"ICD9 category 568, e.g. Peritoneal adhesions (postoperative) (postinfection)",diagnoses_icd,icd_code + icd_version,first 3 characters = 568
+F199,icd9_573,icd_category,"ICD9 category 573, e.g. Chronic passive congestion of liver",diagnoses_icd,icd_code + icd_version,first 3 characters = 573
+F200,icd9_600,icd_category,"ICD9 category 600, e.g. Hypertrophy (benign) of prostate with urinary obstruction and other lower urinary tract symptoms (LUTS)",diagnoses_icd,icd_code + icd_version,first 3 characters = 600
+F201,icd9_781,icd_category,"ICD9 category 781, e.g. Facial weakness",diagnoses_icd,icd_code + icd_version,first 3 characters = 781
+F202,icd9_791,icd_category,"ICD9 category 791, e.g. Other nonspecific findings on examination of urine",diagnoses_icd,icd_code + icd_version,first 3 characters = 791
+F203,icd9_996,icd_category,"ICD9 category 996, e.g. Other complications due to other vascular device, implant, and graft",diagnoses_icd,icd_code + icd_version,first 3 characters = 996
+F204,icd9_E935,icd_category,"ICD9 category E935, e.g. Other opiates and related narcotics causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E935
+F205,icd9_V16,icd_category,"ICD9 category V16, e.g. Family history of malignant neoplasm of trachea, bronchus, and lung",diagnoses_icd,icd_code + icd_version,first 3 characters = V16
+F206,icd9_V44,icd_category,"ICD9 category V44, e.g. Colostomy status",diagnoses_icd,icd_code + icd_version,first 3 characters = V44
+F207,icd9_V64,icd_category,"ICD9 category V64, e.g. Procedure not carried out for other reasons",diagnoses_icd,icd_code + icd_version,first 3 characters = V64
+F208,icd9_V66,icd_category,"ICD9 category V66, e.g. Encounter for palliative care",diagnoses_icd,icd_code + icd_version,first 3 characters = V66
+F209,icd10_A04,icd_category,"ICD10 category A04, e.g. Enterocolitis due to Clostridium difficile, not specified as recurrent",diagnoses_icd,icd_code + icd_version,first 3 characters = A04
+F210,icd10_B37,icd_category,"ICD10 category B37, e.g. Other urogenital candidiasis",diagnoses_icd,icd_code + icd_version,first 3 characters = B37
+F211,icd10_D47,icd_category,"ICD10 category D47, e.g. Monoclonal gammopathy",diagnoses_icd,icd_code + icd_version,first 3 characters = D47
+F212,icd10_D72,icd_category,"ICD10 category D72, e.g. Decreased white blood cell count, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D72
+F213,icd10_E04,icd_category,"ICD10 category E04, e.g. Nontoxic multinodular goiter",diagnoses_icd,icd_code + icd_version,first 3 characters = E04
+F214,icd10_E46,icd_category,"ICD10 category E46, e.g. Unspecified protein-calorie malnutrition",diagnoses_icd,icd_code + icd_version,first 3 characters = E46
+F215,icd10_F05,icd_category,"ICD10 category F05, e.g. Delirium due to known physiological condition",diagnoses_icd,icd_code + icd_version,first 3 characters = F05
+F216,icd10_F20,icd_category,"ICD10 category F20, e.g. Paranoid schizophrenia",diagnoses_icd,icd_code + icd_version,first 3 characters = F20
+F217,icd10_I08,icd_category,"ICD10 category I08, e.g. Rheumatic disorders of both mitral and tricuspid valves",diagnoses_icd,icd_code + icd_version,first 3 characters = I08
+F218,icd10_I31,icd_category,"ICD10 category I31, e.g. Disease of pericardium, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = I31
+F219,icd10_I71,icd_category,"ICD10 category I71, e.g. Dissection of abdominal aorta",diagnoses_icd,icd_code + icd_version,first 3 characters = I71
+F220,icd10_J91,icd_category,"ICD10 category J91, e.g. Malignant pleural effusion",diagnoses_icd,icd_code + icd_version,first 3 characters = J91
+F221,icd10_K22,icd_category,"ICD10 category K22, e.g. Barrett's esophagus without dysplasia",diagnoses_icd,icd_code + icd_version,first 3 characters = K22
+F222,icd10_K31,icd_category,"ICD10 category K31, e.g. Other diseases of stomach and duodenum",diagnoses_icd,icd_code + icd_version,first 3 characters = K31
+F223,icd10_M54,icd_category,"ICD10 category M54, e.g. Other dorsalgia",diagnoses_icd,icd_code + icd_version,first 3 characters = M54
+F224,icd10_N14,icd_category,"ICD10 category N14, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = N14
+F225,icd10_R34,icd_category,"ICD10 category R34, e.g. Anuria and oliguria",diagnoses_icd,icd_code + icd_version,first 3 characters = R34
+F226,icd10_R79,icd_category,"ICD10 category R79, e.g. Abnormal coagulation profile",diagnoses_icd,icd_code + icd_version,first 3 characters = R79
+F227,icd10_T17,icd_category,"ICD10 category T17, e.g. Other foreign object in respiratory tract, part unspecified in causing asphyxiation, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T17
+F228,icd10_W19,icd_category,"ICD10 category W19, e.g. Unspecified fall, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = W19
+F229,icd10_Z00,icd_category,"ICD10 category Z00, e.g. Encounter for examination for normal comparison and control in clinical research program",diagnoses_icd,icd_code + icd_version,first 3 characters = Z00
+F230,icd10_Z16,icd_category,"ICD10 category Z16, e.g. Resistance to penicillins",diagnoses_icd,icd_code + icd_version,first 3 characters = Z16
+F231,icd10_Z45,icd_category,"ICD10 category Z45, e.g. Encounter for adjustment and management of other part of cardiac pacemaker",diagnoses_icd,icd_code + icd_version,first 3 characters = Z45
+F232,icd10_Z59,icd_category,"ICD10 category Z59, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = Z59
+F233,icd10_Z90,icd_category,"ICD10 category Z90, e.g. Acquired absence of left breast and nipple",diagnoses_icd,icd_code + icd_version,first 3 characters = Z90
+F234,icd10_Z92,icd_category,"ICD10 category Z92, e.g. Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission to current facility",diagnoses_icd,icd_code + icd_version,first 3 characters = Z92
+F235,icd10_Z93,icd_category,"ICD10 category Z93, e.g. Tracheostomy status",diagnoses_icd,icd_code + icd_version,first 3 characters = Z93
+F236,icd10_Z98,icd_category,"ICD10 category Z98, e.g. Bariatric surgery status",diagnoses_icd,icd_code + icd_version,first 3 characters = Z98
+F237,icd9_038,icd_category,"ICD9 category 038, e.g. Unspecified septicemia",diagnoses_icd,icd_code + icd_version,first 3 characters = 038
+F238,icd9_070,icd_category,"ICD9 category 070, e.g. Unspecified viral hepatitis C without hepatic coma",diagnoses_icd,icd_code + icd_version,first 3 characters = 070
+F239,icd9_291,icd_category,"ICD9 category 291, e.g. Alcohol withdrawal delirium",diagnoses_icd,icd_code + icd_version,first 3 characters = 291
+F240,icd9_305,icd_category,"ICD9 category 305, e.g. Cocaine abuse, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 305
+F241,icd9_309,icd_category,"ICD9 category 309, e.g. Posttraumatic stress disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = 309
+F242,icd9_349,icd_category,"ICD9 category 349, e.g. Toxic encephalopathy",diagnoses_icd,icd_code + icd_version,first 3 characters = 349
+F243,icd9_356,icd_category,"ICD9 category 356, e.g. Unspecified hereditary and idiopathic peripheral neuropathy",diagnoses_icd,icd_code + icd_version,first 3 characters = 356
+F244,icd9_357,icd_category,"ICD9 category 357, e.g. Polyneuropathy in diabetes",diagnoses_icd,icd_code + icd_version,first 3 characters = 357
+F245,icd9_362,icd_category,"ICD9 category 362, e.g. Background diabetic retinopathy",diagnoses_icd,icd_code + icd_version,first 3 characters = 362
+F246,icd9_423,icd_category,"ICD9 category 423, e.g. Unspecified disease of pericardium",diagnoses_icd,icd_code + icd_version,first 3 characters = 423
+F247,icd9_440,icd_category,"ICD9 category 440, e.g. Atherosclerosis of aorta",diagnoses_icd,icd_code + icd_version,first 3 characters = 440
+F248,icd9_456,icd_category,"ICD9 category 456, e.g. Esophageal varices in diseases classified elsewhere, with bleeding",diagnoses_icd,icd_code + icd_version,first 3 characters = 456
+F249,icd9_564,icd_category,"ICD9 category 564, e.g. Irritable bowel syndrome",diagnoses_icd,icd_code + icd_version,first 3 characters = 564
+F250,icd9_567,icd_category,"ICD9 category 567, e.g. Peritoneal abscess",diagnoses_icd,icd_code + icd_version,first 3 characters = 567
+F251,icd9_569,icd_category,"ICD9 category 569, e.g. Fistula of intestine, excluding rectum and anus",diagnoses_icd,icd_code + icd_version,first 3 characters = 569
+F252,icd9_572,icd_category,"ICD9 category 572, e.g. Portal hypertension",diagnoses_icd,icd_code + icd_version,first 3 characters = 572
+F253,icd9_576,icd_category,"ICD9 category 576, e.g. Cholangitis",diagnoses_icd,icd_code + icd_version,first 3 characters = 576
+F254,icd9_577,icd_category,"ICD9 category 577, e.g. Acute pancreatitis",diagnoses_icd,icd_code + icd_version,first 3 characters = 577
+F255,icd9_578,icd_category,"ICD9 category 578, e.g. Hemorrhage of gastrointestinal tract, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 578
+F256,icd9_593,icd_category,"ICD9 category 593, e.g. Unspecified disorder of kidney and ureter",diagnoses_icd,icd_code + icd_version,first 3 characters = 593
+F257,icd9_692,icd_category,"ICD9 category 692, e.g. Contact dermatitis and other eczema, unspecified cause",diagnoses_icd,icd_code + icd_version,first 3 characters = 692
+F258,icd9_784,icd_category,"ICD9 category 784, e.g. Dysphonia",diagnoses_icd,icd_code + icd_version,first 3 characters = 784
+F259,icd9_793,icd_category,"ICD9 category 793, e.g. Solitary pulmonary nodule",diagnoses_icd,icd_code + icd_version,first 3 characters = 793
+F260,icd9_807,icd_category,"ICD9 category 807, e.g. Closed fracture of four ribs",diagnoses_icd,icd_code + icd_version,first 3 characters = 807
+F261,icd9_E870,icd_category,"ICD9 category E870, e.g. Accidental cut, puncture, perforation or hemorrhage during surgical operation",diagnoses_icd,icd_code + icd_version,first 4 characters = E870
+F262,icd9_E934,icd_category,"ICD9 category E934, e.g. Anticoagulants causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E934
+F263,icd9_V13,icd_category,"ICD9 category V13, e.g. Personal history, urinary (tract) infection",diagnoses_icd,icd_code + icd_version,first 3 characters = V13
+F264,icd9_V17,icd_category,"ICD9 category V17, e.g. Family history of ischemic heart disease",diagnoses_icd,icd_code + icd_version,first 3 characters = V17
+F265,icd9_V46,icd_category,"ICD9 category V46, e.g. Other dependence on machines, supplemental oxygen",diagnoses_icd,icd_code + icd_version,first 3 characters = V46
+F266,icd10_B19,icd_category,"ICD10 category B19, e.g. Unspecified viral hepatitis C without hepatic coma",diagnoses_icd,icd_code + icd_version,first 3 characters = B19
+F267,icd10_D70,icd_category,"ICD10 category D70, e.g. Neutropenia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D70
+F268,icd10_F09,icd_category,"ICD10 category F09, e.g. Unspecified mental disorder due to known physiological condition",diagnoses_icd,icd_code + icd_version,first 3 characters = F09
+F269,icd10_F12,icd_category,"ICD10 category F12, e.g. Cannabis dependence, uncomplicated",diagnoses_icd,icd_code + icd_version,first 3 characters = F12
+F270,icd10_F19,icd_category,"ICD10 category F19, e.g. Other psychoactive substance abuse, uncomplicated",diagnoses_icd,icd_code + icd_version,first 3 characters = F19
+F271,icd10_F25,icd_category,"ICD10 category F25, e.g. Schizoaffective disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = F25
+F272,icd10_G31,icd_category,"ICD10 category G31, e.g. Mild cognitive impairment of uncertain or unknown etiology",diagnoses_icd,icd_code + icd_version,first 3 characters = G31
+F273,icd10_G43,icd_category,"ICD10 category G43, e.g. Migraine, unspecified, not intractable, without status migrainosus",diagnoses_icd,icd_code + icd_version,first 3 characters = G43
+F274,icd10_G62,icd_category,"ICD10 category G62, e.g. Polyneuropathy, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = G62
+F275,icd10_G81,icd_category,"ICD10 category G81, e.g. Hemiplegia, unspecified affecting left nondominant side",diagnoses_icd,icd_code + icd_version,first 3 characters = G81
+F276,icd10_G92,icd_category,"ICD10 category G92, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = G92
+F277,icd10_H35,icd_category,"ICD10 category H35, e.g. Unspecified macular degeneration",diagnoses_icd,icd_code + icd_version,first 3 characters = H35
+F278,icd10_H53,icd_category,"ICD10 category H53, e.g. Homonymous bilateral field defects, left side",diagnoses_icd,icd_code + icd_version,first 3 characters = H53
+F279,icd10_I42,icd_category,"ICD10 category I42, e.g. Cardiomyopathy due to drug and external agent",diagnoses_icd,icd_code + icd_version,first 3 characters = I42
+F280,icd10_I85,icd_category,"ICD10 category I85, e.g. Secondary esophageal varices without bleeding",diagnoses_icd,icd_code + icd_version,first 3 characters = I85
+F281,icd10_I87,icd_category,"ICD10 category I87, e.g. Compression of vein",diagnoses_icd,icd_code + icd_version,first 3 characters = I87
+F282,icd10_J15,icd_category,"ICD10 category J15, e.g. Pneumonia due to Methicillin susceptible Staphylococcus aureus",diagnoses_icd,icd_code + icd_version,first 3 characters = J15
+F283,icd10_K28,icd_category,"ICD10 category K28, e.g. Gastrojejunal ulcer, unspecified as acute or chronic, without hemorrhage or perforation",diagnoses_icd,icd_code + icd_version,first 3 characters = K28
+F284,icd10_K44,icd_category,"ICD10 category K44, e.g. Diaphragmatic hernia without obstruction or gangrene",diagnoses_icd,icd_code + icd_version,first 3 characters = K44
+F285,icd10_K56,icd_category,"ICD10 category K56, e.g. Ileus, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = K56
+F286,icd10_K57,icd_category,"ICD10 category K57, e.g. Diverticulosis of large intestine without perforation or abscess without bleeding",diagnoses_icd,icd_code + icd_version,first 3 characters = K57
+F287,icd10_K64,icd_category,"ICD10 category K64, e.g. Unspecified hemorrhoids",diagnoses_icd,icd_code + icd_version,first 3 characters = K64
+F288,icd10_K66,icd_category,"ICD10 category K66, e.g. Hemoperitoneum",diagnoses_icd,icd_code + icd_version,first 3 characters = K66
+F289,icd10_K75,icd_category,"ICD10 category K75, e.g. Nonalcoholic steatohepatitis (NASH)",diagnoses_icd,icd_code + icd_version,first 3 characters = K75
+F290,icd10_L85,icd_category,"ICD10 category L85, e.g. Acquired keratosis [keratoderma] palmaris et plantaris",diagnoses_icd,icd_code + icd_version,first 3 characters = L85
+F291,icd10_L97,icd_category,"ICD10 category L97, e.g. Non-pressure chronic ulcer of other part of right foot with unspecified severity",diagnoses_icd,icd_code + icd_version,first 3 characters = L97
+F292,icd10_M17,icd_category,"ICD10 category M17, e.g. Unilateral primary osteoarthritis, left knee",diagnoses_icd,icd_code + icd_version,first 3 characters = M17
+F293,icd10_M19,icd_category,"ICD10 category M19, e.g. Primary osteoarthritis, unspecified shoulder",diagnoses_icd,icd_code + icd_version,first 3 characters = M19
+F294,icd10_M35,icd_category,"ICD10 category M35, e.g. Other overlap syndromes",diagnoses_icd,icd_code + icd_version,first 3 characters = M35
+F295,icd10_M48,icd_category,"ICD10 category M48, e.g. Collapsed vertebra, not elsewhere classified, thoracic region, initial encounter for fracture",diagnoses_icd,icd_code + icd_version,first 3 characters = M48
+F296,icd10_M72,icd_category,"ICD10 category M72, e.g. Necrotizing fasciitis",diagnoses_icd,icd_code + icd_version,first 3 characters = M72
+F297,icd10_R00,icd_category,"ICD10 category R00, e.g. Bradycardia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = R00
+F298,icd10_R18,icd_category,"ICD10 category R18, e.g. Other ascites",diagnoses_icd,icd_code + icd_version,first 3 characters = R18
+F299,icd10_R22,icd_category,"ICD10 category R22, e.g. Localized swelling, mass and lump, unspecified lower limb",diagnoses_icd,icd_code + icd_version,first 3 characters = R22
+F300,icd10_R64,icd_category,"ICD10 category R64, e.g. Cachexia",diagnoses_icd,icd_code + icd_version,first 3 characters = R64
+F301,icd10_S06,icd_category,"ICD10 category S06, e.g. Traumatic hemorrhage of left cerebrum with loss of consciousness of any duration with death due to brain injury prior to regaining consciousness, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S06
+F302,icd10_S80,icd_category,"ICD10 category S80, e.g. Contusion of left lower leg, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S80
+F303,icd10_T36,icd_category,"ICD10 category T36, e.g. Adverse effect of cephalosporins and other beta-lactam antibiotics, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T36
+F304,icd10_T40,icd_category,"ICD10 category T40, e.g. Adverse effect of other opioids, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T40
+F305,icd10_T80,icd_category,"ICD10 category T80, e.g. Unspecified infection due to central venous catheter, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T80
+F306,icd10_Z43,icd_category,"ICD10 category Z43, e.g. Encounter for attention to colostomy",diagnoses_icd,icd_code + icd_version,first 3 characters = Z43
+F307,icd10_Z53,icd_category,"ICD10 category Z53, e.g. Procedure and treatment not carried out because of other contraindication",diagnoses_icd,icd_code + icd_version,first 3 characters = Z53
+F308,icd10_Z80,icd_category,"ICD10 category Z80, e.g. Family history of malignant neoplasm of trachea, bronchus and lung",diagnoses_icd,icd_code + icd_version,first 3 characters = Z80
+F309,icd10_Z96,icd_category,"ICD10 category Z96, e.g. Presence of right artificial knee joint",diagnoses_icd,icd_code + icd_version,first 3 characters = Z96
+F310,icd9_117,icd_category,"ICD9 category 117, e.g. Aspergillosis",diagnoses_icd,icd_code + icd_version,first 3 characters = 117
+F311,icd9_225,icd_category,"ICD9 category 225, e.g. Benign neoplasm of cerebral meninges",diagnoses_icd,icd_code + icd_version,first 3 characters = 225
+F312,icd9_241,icd_category,"ICD9 category 241, e.g. Nontoxic multinodular goiter",diagnoses_icd,icd_code + icd_version,first 3 characters = 241
+F313,icd9_255,icd_category,"ICD9 category 255, e.g. Glucocorticoid deficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = 255
+F314,icd9_266,icd_category,"ICD9 category 266, e.g. Other B-complex deficiencies",diagnoses_icd,icd_code + icd_version,first 3 characters = 266
+F315,icd9_284,icd_category,"ICD9 category 284, e.g. Other pancytopenia",diagnoses_icd,icd_code + icd_version,first 3 characters = 284
+F316,icd9_292,icd_category,"ICD9 category 292, e.g. Drug-induced mood disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = 292
+F317,icd9_295,icd_category,"ICD9 category 295, e.g. Schizoaffective disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 295
+F318,icd9_296,icd_category,"ICD9 category 296, e.g. Bipolar disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 296
+F319,icd9_298,icd_category,"ICD9 category 298, e.g. Unspecified psychosis",diagnoses_icd,icd_code + icd_version,first 3 characters = 298
+F320,icd9_314,icd_category,"ICD9 category 314, e.g. Attention deficit disorder with hyperactivity",diagnoses_icd,icd_code + icd_version,first 3 characters = 314
+F321,icd9_389,icd_category,"ICD9 category 389, e.g. Unspecified hearing loss",diagnoses_icd,icd_code + icd_version,first 3 characters = 389
+F322,icd9_444,icd_category,"ICD9 category 444, e.g. Embolism and thrombosis of other specified artery",diagnoses_icd,icd_code + icd_version,first 3 characters = 444
+F323,icd9_447,icd_category,"ICD9 category 447, e.g. Stricture of artery",diagnoses_icd,icd_code + icd_version,first 3 characters = 447
+F324,icd9_451,icd_category,"ICD9 category 451, e.g. Phlebitis and thrombophlebitis of superficial veins of upper extremities",diagnoses_icd,icd_code + icd_version,first 3 characters = 451
+F325,icd9_453,icd_category,"ICD9 category 453, e.g. Acute venous embolism and thrombosis of upper extremity, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 453
+F326,icd9_455,icd_category,"ICD9 category 455, e.g. Unspecified hemorrhoids without mention of complication",diagnoses_icd,icd_code + icd_version,first 3 characters = 455
+F327,icd9_473,icd_category,"ICD9 category 473, e.g. Unspecified sinusitis (chronic)",diagnoses_icd,icd_code + icd_version,first 3 characters = 473
+F328,icd9_494,icd_category,"ICD9 category 494, e.g. Bronchiectasis without acute exacerbation",diagnoses_icd,icd_code + icd_version,first 3 characters = 494
+F329,icd9_514,icd_category,"ICD9 category 514, e.g. Pulmonary congestion and hypostasis",diagnoses_icd,icd_code + icd_version,first 3 characters = 514
+F330,icd9_570,icd_category,"ICD9 category 570, e.g. Acute and subacute necrosis of liver",diagnoses_icd,icd_code + icd_version,first 3 characters = 570
+F331,icd9_583,icd_category,"ICD9 category 583, e.g. Nephritis and nephropathy, not specified as acute or chronic, with other specified pathological lesion in kidney",diagnoses_icd,icd_code + icd_version,first 3 characters = 583
+F332,icd9_592,icd_category,"ICD9 category 592, e.g. Calculus of kidney",diagnoses_icd,icd_code + icd_version,first 3 characters = 592
+F333,icd9_598,icd_category,"ICD9 category 598, e.g. Urethral stricture, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 598
+F334,icd9_693,icd_category,"ICD9 category 693, e.g. Dermatitis due to drugs and medicines taken internally",diagnoses_icd,icd_code + icd_version,first 3 characters = 693
+F335,icd9_707,icd_category,"ICD9 category 707, e.g. Ulcer of other part of foot",diagnoses_icd,icd_code + icd_version,first 3 characters = 707
+F336,icd9_728,icd_category,"ICD9 category 728, e.g. Other disorders of muscle, ligament, and fascia",diagnoses_icd,icd_code + icd_version,first 3 characters = 728
+F337,icd9_729,icd_category,"ICD9 category 729, e.g. Pain in limb",diagnoses_icd,icd_code + icd_version,first 3 characters = 729
+F338,icd9_730,icd_category,"ICD9 category 730, e.g. Unspecified osteomyelitis, ankle and foot",diagnoses_icd,icd_code + icd_version,first 3 characters = 730
+F339,icd9_752,icd_category,"ICD9 category 752, e.g. Hypospadias",diagnoses_icd,icd_code + icd_version,first 3 characters = 752
+F340,icd9_753,icd_category,"ICD9 category 753, e.g. Cystic kidney disease, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 753
+F341,icd9_805,icd_category,"ICD9 category 805, e.g. Closed fracture of lumbar vertebra without mention of spinal cord injury",diagnoses_icd,icd_code + icd_version,first 3 characters = 805
+F342,icd9_860,icd_category,"ICD9 category 860, e.g. Traumatic pneumothorax without mention of open wound into thorax",diagnoses_icd,icd_code + icd_version,first 3 characters = 860
+F343,icd9_999,icd_category,"ICD9 category 999, e.g. Other and unspecified infection due to central venous catheter",diagnoses_icd,icd_code + icd_version,first 3 characters = 999
+F344,icd9_E812,icd_category,"ICD9 category E812, e.g. Other motor vehicle traffic accident involving collision with motor vehicle injuring driver of motor vehicle other than motorcycle",diagnoses_icd,icd_code + icd_version,first 4 characters = E812
+F345,icd9_E815,icd_category,"ICD9 category E815, e.g. Other motor vehicle traffic accident involving collision on the highway injuring driver of motor vehicle other than motorcycle",diagnoses_icd,icd_code + icd_version,first 4 characters = E815
+F346,icd9_E880,icd_category,"ICD9 category E880, e.g. Accidental fall on or from other stairs or steps",diagnoses_icd,icd_code + icd_version,first 4 characters = E880
+F347,icd9_E931,icd_category,"ICD9 category E931, e.g. Other and unspecified anti-infectives causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E931
+F348,icd9_E932,icd_category,"ICD9 category E932, e.g. Adrenal cortical steroids causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E932
+F349,icd9_E933,icd_category,"ICD9 category E933, e.g. Antineoplastic and immunosuppressive drugs causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E933
+F350,icd9_E944,icd_category,"ICD9 category E944, e.g. Other diuretics causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E944
+F351,icd9_E947,icd_category,"ICD9 category E947, e.g. Other drugs and medicinal substances causing adverse effects in therapeutic use",diagnoses_icd,icd_code + icd_version,first 4 characters = E947
+F352,icd9_V04,icd_category,"ICD9 category V04, e.g. Need for prophylactic vaccination and inoculation against influenza",diagnoses_icd,icd_code + icd_version,first 3 characters = V04
+F353,icd9_V11,icd_category,"ICD9 category V11, e.g. Personal history of alcoholism",diagnoses_icd,icd_code + icd_version,first 3 characters = V11
+F354,icd9_V14,icd_category,"ICD9 category V14, e.g. Personal history of allergy to penicillin",diagnoses_icd,icd_code + icd_version,first 3 characters = V14
+F355,icd9_V42,icd_category,"ICD9 category V42, e.g. Bone marrow replaced by transplant",diagnoses_icd,icd_code + icd_version,first 3 characters = V42
+F356,icd10_B00,icd_category,"ICD10 category B00, e.g. Herpesviral infection, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = B00
+F357,icd10_B35,icd_category,"ICD10 category B35, e.g. Tinea cruris",diagnoses_icd,icd_code + icd_version,first 3 characters = B35
+F358,icd10_B44,icd_category,"ICD10 category B44, e.g. Other pulmonary aspergillosis",diagnoses_icd,icd_code + icd_version,first 3 characters = B44
+F359,icd10_B59,icd_category,"ICD10 category B59, e.g. Pneumocystosis",diagnoses_icd,icd_code + icd_version,first 3 characters = B59
+F360,icd10_D12,icd_category,"ICD10 category D12, e.g. Benign neoplasm of descending colon",diagnoses_icd,icd_code + icd_version,first 3 characters = D12
+F361,icd10_D32,icd_category,"ICD10 category D32, e.g. Benign neoplasm of meninges, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D32
+F362,icd10_D46,icd_category,"ICD10 category D46, e.g. Myelodysplastic syndrome, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D46
+F363,icd10_D59,icd_category,"ICD10 category D59, e.g. Acquired hemolytic anemia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D59
+F364,icd10_D61,icd_category,"ICD10 category D61, e.g. Other pancytopenia",diagnoses_icd,icd_code + icd_version,first 3 characters = D61
+F365,icd10_D73,icd_category,"ICD10 category D73, e.g. Infarction of spleen",diagnoses_icd,icd_code + icd_version,first 3 characters = D73
+F366,icd10_D86,icd_category,"ICD10 category D86, e.g. Sarcoidosis, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D86
+F367,icd10_D89,icd_category,"ICD10 category D89, e.g. Graft-versus-host disease, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = D89
+F368,icd10_E05,icd_category,"ICD10 category E05, e.g. Thyrotoxicosis with toxic multinodular goiter without thyrotoxic crisis or storm",diagnoses_icd,icd_code + icd_version,first 3 characters = E05
+F369,icd10_E08,icd_category,"ICD10 category E08, e.g. Diabetes mellitus due to underlying condition with hyperglycemia",diagnoses_icd,icd_code + icd_version,first 3 characters = E08
+F370,icd10_E16,icd_category,"ICD10 category E16, e.g. Hypoglycemia, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = E16
+F371,icd10_E22,icd_category,"ICD10 category E22, e.g. Syndrome of inappropriate secretion of antidiuretic hormone",diagnoses_icd,icd_code + icd_version,first 3 characters = E22
+F372,icd10_E27,icd_category,"ICD10 category E27, e.g. Other specified disorders of adrenal gland",diagnoses_icd,icd_code + icd_version,first 3 characters = E27
+F373,icd10_E51,icd_category,"ICD10 category E51, e.g. Wet beriberi",diagnoses_icd,icd_code + icd_version,first 3 characters = E51
+F374,icd10_E59,icd_category,"ICD10 category E59, e.g. Dietary selenium deficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = E59
+F375,icd10_E60,icd_category,"ICD10 category E60, e.g. Dietary zinc deficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = E60
+F376,icd10_E79,icd_category,"ICD10 category E79, e.g. Hyperuricemia without signs of inflammatory arthritis and tophaceous disease",diagnoses_icd,icd_code + icd_version,first 3 characters = E79
+F377,icd10_E80,icd_category,"ICD10 category E80, e.g. Other disorders of bilirubin metabolism",diagnoses_icd,icd_code + icd_version,first 3 characters = E80
+F378,icd10_F11,icd_category,"ICD10 category F11, e.g. Opioid abuse, uncomplicated",diagnoses_icd,icd_code + icd_version,first 3 characters = F11
+F379,icd10_F14,icd_category,"ICD10 category F14, e.g. Cocaine use, unspecified, uncomplicated",diagnoses_icd,icd_code + icd_version,first 3 characters = F14
+F380,icd10_F28,icd_category,"ICD10 category F28, e.g. Other psychotic disorder not due to a substance or known physiological condition",diagnoses_icd,icd_code + icd_version,first 3 characters = F28
+F381,icd10_F29,icd_category,"ICD10 category F29, e.g. Unspecified psychosis not due to a substance or known physiological condition",diagnoses_icd,icd_code + icd_version,first 3 characters = F29
+F382,icd10_F31,icd_category,"ICD10 category F31, e.g. Bipolar disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = F31
+F383,icd10_F44,icd_category,"ICD10 category F44, e.g. Dissociative and conversion disorder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = F44
+F384,icd10_F50,icd_category,"ICD10 category F50, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = F50
+F385,icd10_F51,icd_category,"ICD10 category F51, e.g. Sleep terrors [night terrors]",diagnoses_icd,icd_code + icd_version,first 3 characters = F51
+F386,icd10_F60,icd_category,"ICD10 category F60, e.g. Borderline personality disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = F60
+F387,icd10_G12,icd_category,"ICD10 category G12, e.g. Amyotrophic lateral sclerosis",diagnoses_icd,icd_code + icd_version,first 3 characters = G12
+F388,icd10_G44,icd_category,"ICD10 category G44, e.g. Tension-type headache, unspecified, not intractable",diagnoses_icd,icd_code + icd_version,first 3 characters = G44
+F389,icd10_H04,icd_category,"ICD10 category H04, e.g. Dry eye syndrome of bilateral lacrimal glands",diagnoses_icd,icd_code + icd_version,first 3 characters = H04
+F390,icd10_H11,icd_category,"ICD10 category H11, e.g. Conjunctival hemorrhage, bilateral",diagnoses_icd,icd_code + icd_version,first 3 characters = H11
+F391,icd10_H26,icd_category,"ICD10 category H26, e.g. Unspecified cataract",diagnoses_icd,icd_code + icd_version,first 3 characters = H26
+F392,icd10_H34,icd_category,"ICD10 category H34, e.g. Retinal artery branch occlusion, unspecified eye",diagnoses_icd,icd_code + icd_version,first 3 characters = H34
+F393,icd10_H40,icd_category,"ICD10 category H40, e.g. Unspecified glaucoma",diagnoses_icd,icd_code + icd_version,first 3 characters = H40
+F394,icd10_H54,icd_category,"ICD10 category H54, e.g. Legal blindness, as defined in USA",diagnoses_icd,icd_code + icd_version,first 3 characters = H54
+F395,icd10_H61,icd_category,"ICD10 category H61, e.g. Impacted cerumen, unspecified ear",diagnoses_icd,icd_code + icd_version,first 3 characters = H61
+F396,icd10_H81,icd_category,"ICD10 category H81, e.g. Benign paroxysmal vertigo, unspecified ear",diagnoses_icd,icd_code + icd_version,first 3 characters = H81
+F397,icd10_I07,icd_category,"ICD10 category I07, e.g. Rheumatic tricuspid insufficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = I07
+F398,icd10_I33,icd_category,"ICD10 category I33, e.g. Acute and subacute infective endocarditis",diagnoses_icd,icd_code + icd_version,first 3 characters = I33
+F399,icd10_I35,icd_category,"ICD10 category I35, e.g. Nonrheumatic aortic (valve) stenosis",diagnoses_icd,icd_code + icd_version,first 3 characters = I35
+F400,icd10_I36,icd_category,"ICD10 category I36, e.g. Nonrheumatic tricuspid (valve) insufficiency",diagnoses_icd,icd_code + icd_version,first 3 characters = I36
+F401,icd10_I44,icd_category,"ICD10 category I44, e.g. Left bundle-branch block, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = I44
+F402,icd10_I46,icd_category,"ICD10 category I46, e.g. Cardiac arrest due to underlying cardiac condition",diagnoses_icd,icd_code + icd_version,first 3 characters = I46
+F403,icd10_I51,icd_category,"ICD10 category I51, e.g. Takotsubo syndrome",diagnoses_icd,icd_code + icd_version,first 3 characters = I51
+F404,icd10_I65,icd_category,"ICD10 category I65, e.g. Occlusion and stenosis of left carotid artery",diagnoses_icd,icd_code + icd_version,first 3 characters = I65
+F405,icd10_I67,icd_category,"ICD10 category I67, e.g. Cerebral aneurysm, nonruptured",diagnoses_icd,icd_code + icd_version,first 3 characters = I67
+F406,icd10_I70,icd_category,"ICD10 category I70, e.g. Atherosclerosis of renal artery",diagnoses_icd,icd_code + icd_version,first 3 characters = I70
+F407,icd10_I72,icd_category,"ICD10 category I72, e.g. Aneurysm of artery of lower extremity",diagnoses_icd,icd_code + icd_version,first 3 characters = I72
+F408,icd10_I73,icd_category,"ICD10 category I73, e.g. Peripheral vascular disease, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = I73
+F409,icd10_I77,icd_category,"ICD10 category I77, e.g. Other specified disorders of arteries and arterioles",diagnoses_icd,icd_code + icd_version,first 3 characters = I77
+F410,icd10_I81,icd_category,"ICD10 category I81, e.g. Portal vein thrombosis",diagnoses_icd,icd_code + icd_version,first 3 characters = I81
+F411,icd10_J30,icd_category,"ICD10 category J30, e.g. Allergic rhinitis, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = J30
+F412,icd10_J39,icd_category,"ICD10 category J39, e.g. Other specified diseases of upper respiratory tract",diagnoses_icd,icd_code + icd_version,first 3 characters = J39
+F413,icd10_J60,icd_category,"ICD10 category J60, e.g. Coalworker's pneumoconiosis",diagnoses_icd,icd_code + icd_version,first 3 characters = J60
+F414,icd10_J94,icd_category,"ICD10 category J94, e.g. Hemothorax",diagnoses_icd,icd_code + icd_version,first 3 characters = J94
+F415,icd10_K04,icd_category,"ICD10 category K04, e.g. Periapical abscess without sinus",diagnoses_icd,icd_code + icd_version,first 3 characters = K04
+F416,icd10_K20,icd_category,"ICD10 category K20, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = K20
+F417,icd10_K29,icd_category,"ICD10 category K29, e.g. Other gastritis without bleeding",diagnoses_icd,icd_code + icd_version,first 3 characters = K29
+F418,icd10_K51,icd_category,"ICD10 category K51, e.g. Ulcerative colitis, unspecified, without complications",diagnoses_icd,icd_code + icd_version,first 3 characters = K51
+F419,icd10_K52,icd_category,"ICD10 category K52, e.g. Toxic gastroenteritis and colitis",diagnoses_icd,icd_code + icd_version,first 3 characters = K52
+F420,icd10_K63,icd_category,"ICD10 category K63, e.g. Polyp of colon",diagnoses_icd,icd_code + icd_version,first 3 characters = K63
+F421,icd10_K65,icd_category,"ICD10 category K65, e.g. Peritonitis, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = K65
+F422,icd10_K80,icd_category,"ICD10 category K80, e.g. Calculus of gallbladder without cholecystitis without obstruction",diagnoses_icd,icd_code + icd_version,first 3 characters = K80
+F423,icd10_K85,icd_category,"ICD10 category K85, e.g. Alcohol induced acute pancreatitis without necrosis or infection",diagnoses_icd,icd_code + icd_version,first 3 characters = K85
+F424,icd10_K86,icd_category,"ICD10 category K86, e.g. Other chronic pancreatitis",diagnoses_icd,icd_code + icd_version,first 3 characters = K86
+F425,icd10_K95,icd_category,"ICD10 category K95, e.g. Other complications of other bariatric procedure",diagnoses_icd,icd_code + icd_version,first 3 characters = K95
+F426,icd10_L05,icd_category,"ICD10 category L05, e.g. Pilonidal cyst without abscess",diagnoses_icd,icd_code + icd_version,first 3 characters = L05
+F427,icd10_L27,icd_category,"ICD10 category L27, e.g. Localized skin eruption due to drugs and medicaments taken internally",diagnoses_icd,icd_code + icd_version,first 3 characters = L27
+F428,icd10_L28,icd_category,"ICD10 category L28, e.g. Prurigo nodularis",diagnoses_icd,icd_code + icd_version,first 3 characters = L28
+F429,icd10_L40,icd_category,"ICD10 category L40, e.g. Psoriasis, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = L40
+F430,icd10_L57,icd_category,"ICD10 category L57, e.g. Actinic keratosis",diagnoses_icd,icd_code + icd_version,first 3 characters = L57
+F431,icd10_L72,icd_category,"ICD10 category L72, e.g. Sebaceous cyst",diagnoses_icd,icd_code + icd_version,first 3 characters = L72
+F432,icd10_L89,icd_category,"ICD10 category L89, e.g. Pressure ulcer of other site, unspecified stage",diagnoses_icd,icd_code + icd_version,first 3 characters = L89
+F433,icd10_L93,icd_category,"ICD10 category L93, e.g. Discoid lupus erythematosus",diagnoses_icd,icd_code + icd_version,first 3 characters = L93
+F434,icd10_M16,icd_category,"ICD10 category M16, e.g. Bilateral primary osteoarthritis of hip",diagnoses_icd,icd_code + icd_version,first 3 characters = M16
+F435,icd10_M40,icd_category,"ICD10 category M40, e.g. Unspecified kyphosis, site unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = M40
+F436,icd10_M47,icd_category,"ICD10 category M47, e.g. Spondylosis without myelopathy or radiculopathy, lumbosacral region",diagnoses_icd,icd_code + icd_version,first 3 characters = M47
+F437,icd10_M50,icd_category,"ICD10 category M50, e.g. Other cervical disc degeneration, unspecified cervical region",diagnoses_icd,icd_code + icd_version,first 3 characters = M50
+F438,icd10_M53,icd_category,"ICD10 category M53, e.g. Sacrococcygeal disorders, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = M53
+F439,icd10_M70,icd_category,"ICD10 category M70, e.g. Other bursitis of hip, right hip",diagnoses_icd,icd_code + icd_version,first 3 characters = M70
+F440,icd10_M71,icd_category,"ICD10 category M71, e.g. Bursopathy, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = M71
+F441,icd10_M86,icd_category,"ICD10 category M86, e.g. Other acute osteomyelitis, right ankle and foot",diagnoses_icd,icd_code + icd_version,first 3 characters = M86
+F442,icd10_M94,icd_category,"ICD10 category M94, e.g. Chondrocostal junction syndrome [Tietze]",diagnoses_icd,icd_code + icd_version,first 3 characters = M94
+F443,icd10_M96,icd_category,"ICD10 category M96, e.g. Postprocedural hemorrhage of a musculoskeletal structure following other procedure",diagnoses_icd,icd_code + icd_version,first 3 characters = M96
+F444,icd10_N10,icd_category,"ICD10 category N10, e.g. Acute pyelonephritis",diagnoses_icd,icd_code + icd_version,first 3 characters = N10
+F445,icd10_N12,icd_category,"ICD10 category N12, e.g. Tubulo-interstitial nephritis, not specified as acute or chronic",diagnoses_icd,icd_code + icd_version,first 3 characters = N12
+F446,icd10_N20,icd_category,"ICD10 category N20, e.g. Calculus of kidney",diagnoses_icd,icd_code + icd_version,first 3 characters = N20
+F447,icd10_N28,icd_category,"ICD10 category N28, e.g. Cyst of kidney, acquired",diagnoses_icd,icd_code + icd_version,first 3 characters = N28
+F448,icd10_N31,icd_category,"ICD10 category N31, e.g. Neuromuscular dysfunction of bladder, unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = N31
+F449,icd10_N40,icd_category,"ICD10 category N40, e.g. Benign prostatic hyperplasia without lower urinary tract symptoms",diagnoses_icd,icd_code + icd_version,first 3 characters = N40
+F450,icd10_Q62,icd_category,"ICD10 category Q62, e.g. Congenital hydronephrosis",diagnoses_icd,icd_code + icd_version,first 3 characters = Q62
+F451,icd10_Q64,icd_category,"ICD10 category Q64, e.g. Congenital stricture of urethra",diagnoses_icd,icd_code + icd_version,first 3 characters = Q64
+F452,icd10_R14,icd_category,"ICD10 category R14, e.g. Gas pain",diagnoses_icd,icd_code + icd_version,first 3 characters = R14
+F453,icd10_R15,icd_category,"ICD10 category R15, e.g. Full incontinence of feces",diagnoses_icd,icd_code + icd_version,first 3 characters = R15
+F454,icd10_R16,icd_category,"ICD10 category R16, e.g. Splenomegaly, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = R16
+F455,icd10_R26,icd_category,"ICD10 category R26, e.g. Unsteadiness on feet",diagnoses_icd,icd_code + icd_version,first 3 characters = R26
+F456,icd10_R39,icd_category,"ICD10 category R39, e.g. Hesitancy of micturition",diagnoses_icd,icd_code + icd_version,first 3 characters = R39
+F457,icd10_R40,icd_category,"ICD10 category R40, e.g. Unspecified coma",diagnoses_icd,icd_code + icd_version,first 3 characters = R40
+F458,icd10_R48,icd_category,"ICD10 category R48, e.g. Other symbolic dysfunctions",diagnoses_icd,icd_code + icd_version,first 3 characters = R48
+F459,icd10_R49,icd_category,"ICD10 category R49, e.g. Dysphonia",diagnoses_icd,icd_code + icd_version,first 3 characters = R49
+F460,icd10_R62,icd_category,"ICD10 category R62, e.g. Adult failure to thrive",diagnoses_icd,icd_code + icd_version,first 3 characters = R62
+F461,icd10_R63,icd_category,"ICD10 category R63, e.g. Other symptoms and signs concerning food and fluid intake",diagnoses_icd,icd_code + icd_version,first 3 characters = R63
+F462,icd10_R68,icd_category,"ICD10 category R68, e.g. Hypothermia, not associated with low environmental temperature",diagnoses_icd,icd_code + icd_version,first 3 characters = R68
+F463,icd10_R78,icd_category,"ICD10 category R78, e.g. Bacteremia",diagnoses_icd,icd_code + icd_version,first 3 characters = R78
+F464,icd10_R82,icd_category,"ICD10 category R82, e.g. Hemoglobinuria",diagnoses_icd,icd_code + icd_version,first 3 characters = R82
+F465,icd10_R91,icd_category,"ICD10 category R91, e.g. Other nonspecific abnormal finding of lung field",diagnoses_icd,icd_code + icd_version,first 3 characters = R91
+F466,icd10_S00,icd_category,"ICD10 category S00, e.g. Contusion of scalp, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S00
+F467,icd10_S03,icd_category,"ICD10 category S03, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = S03
+F468,icd10_S09,icd_category,"ICD10 category S09, e.g. Unspecified injury of head, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S09
+F469,icd10_S20,icd_category,"ICD10 category S20, e.g. Contusion of right back wall of thorax, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S20
+F470,icd10_S24,icd_category,"ICD10 category S24, e.g. Concussion and edema of thoracic spinal cord, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S24
+F471,icd10_S25,icd_category,"ICD10 category S25, e.g. Laceration of intercostal blood vessels, left side, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S25
+F472,icd10_S27,icd_category,"ICD10 category S27, e.g. Traumatic hemothorax, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S27
+F473,icd10_S32,icd_category,"ICD10 category S32, e.g. Unspecified fracture of second lumbar vertebra, initial encounter for closed fracture",diagnoses_icd,icd_code + icd_version,first 3 characters = S32
+F474,icd10_S36,icd_category,"ICD10 category S36, e.g. Contusion of other intra-abdominal organs, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S36
+F475,icd10_S37,icd_category,"ICD10 category S37, e.g. Unspecified injury of urethra, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S37
+F476,icd10_S40,icd_category,"ICD10 category S40, e.g. Contusion of left upper arm, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S40
+F477,icd10_S42,icd_category,"ICD10 category S42, e.g. Other displaced fracture of upper end of right humerus, subsequent encounter for fracture with routine healing",diagnoses_icd,icd_code + icd_version,first 3 characters = S42
+F478,icd10_S49,icd_category,"ICD10 category S49, e.g. Unspecified injury of left shoulder and upper arm, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S49
+F479,icd10_S79,icd_category,"ICD10 category S79, e.g. Unspecified injury of left hip, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S79
+F480,icd10_S90,icd_category,"ICD10 category S90, e.g. Contusion of left foot, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = S90
+F481,icd10_T37,icd_category,"ICD10 category T37, e.g. Adverse effect of sulfonamides, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T37
+F482,icd10_T38,icd_category,"ICD10 category T38, e.g. Underdosing of insulin and oral hypoglycemic [antidiabetic] drugs, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T38
+F483,icd10_T42,icd_category,"ICD10 category T42, e.g. Adverse effect of unspecified antiepileptic and sedative-hypnotic drugs, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T42
+F484,icd10_T43,icd_category,"ICD10 category T43, e.g. Adverse effect of unspecified antipsychotics and neuroleptics, sequela",diagnoses_icd,icd_code + icd_version,first 3 characters = T43
+F485,icd10_T46,icd_category,"ICD10 category T46, e.g. Adverse effect of other antihypertensive drugs, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T46
+F486,icd10_T47,icd_category,"ICD10 category T47, e.g. Underdosing of saline and osmotic laxatives, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T47
+F487,icd10_T82,icd_category,"ICD10 category T82, e.g. Other complication of vascular dialysis catheter, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = T82
+F488,icd10_T83,icd_category,"ICD10 category T83, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = T83
+F489,icd10_V27,icd_category,"ICD10 category V27, e.g. title unavailable",diagnoses_icd,icd_code + icd_version,first 3 characters = V27
+F490,icd10_V49,icd_category,"ICD10 category V49, e.g. Car occupant (driver) (passenger) injured in unspecified traffic accident, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = V49
+F491,icd10_V86,icd_category,"ICD10 category V86, e.g. Driver of other special all-terrain or other off-road motor vehicle injured in traffic accident, sequela",diagnoses_icd,icd_code + icd_version,first 3 characters = V86
+F492,icd10_W01,icd_category,"ICD10 category W01, e.g. Fall on same level from slipping, tripping and stumbling without subsequent striking against object, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = W01
+F493,icd10_W10,icd_category,"ICD10 category W10, e.g. Fall (on) (from) other stairs and steps, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = W10
+F494,icd10_W20,icd_category,"ICD10 category W20, e.g. Other cause of strike by thrown, projected or falling object, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = W20
+F495,icd10_X58,icd_category,"ICD10 category X58, e.g. Exposure to other specified factors, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = X58
+F496,icd10_Y04,icd_category,"ICD10 category Y04, e.g. Assault by unarmed brawl or fight, initial encounter",diagnoses_icd,icd_code + icd_version,first 3 characters = Y04
+F497,icd10_Y71,icd_category,"ICD10 category Y71, e.g. Surgical instruments, materials and cardiovascular devices (including sutures) associated with adverse incidents",diagnoses_icd,icd_code + icd_version,first 3 characters = Y71
+F498,icd10_Y82,icd_category,"ICD10 category Y82, e.g. Other medical devices associated with adverse incidents",diagnoses_icd,icd_code + icd_version,first 3 characters = Y82
+F499,icd10_Z20,icd_category,"ICD10 category Z20, e.g. Contact with and (suspected) exposure to other viral communicable diseases",diagnoses_icd,icd_code + icd_version,first 3 characters = Z20
+F500,icd10_Z46,icd_category,"ICD10 category Z46, e.g. Encounter for fitting and adjustment of other specified devices",diagnoses_icd,icd_code + icd_version,first 3 characters = Z46
+F501,icd10_Z76,icd_category,"ICD10 category Z76, e.g. Awaiting organ transplant status",diagnoses_icd,icd_code + icd_version,first 3 characters = Z76
+F502,icd10_Z89,icd_category,"ICD10 category Z89, e.g. Acquired absence of other right toe(s)",diagnoses_icd,icd_code + icd_version,first 3 characters = Z89
+F503,icd10_Z94,icd_category,"ICD10 category Z94, e.g. Stem cells transplant status",diagnoses_icd,icd_code + icd_version,first 3 characters = Z94
+F504,icd9_136,icd_category,"ICD9 category 136, e.g. Unspecified infectious and parasitic diseases",diagnoses_icd,icd_code + icd_version,first 3 characters = 136
+F505,icd9_233,icd_category,"ICD9 category 233, e.g. Carcinoma in situ of breast",diagnoses_icd,icd_code + icd_version,first 3 characters = 233
+F506,icd9_238,icd_category,"ICD9 category 238, e.g. Essential thrombocythemia",diagnoses_icd,icd_code + icd_version,first 3 characters = 238
+F507,icd9_246,icd_category,"ICD9 category 246, e.g. Unspecified disorder of thyroid",diagnoses_icd,icd_code + icd_version,first 3 characters = 246
+F508,icd9_249,icd_category,"ICD9 category 249, e.g. Secondary diabetes mellitus without mention of complication, not stated as uncontrolled, or unspecified",diagnoses_icd,icd_code + icd_version,first 3 characters = 249
+F509,icd9_253,icd_category,"ICD9 category 253, e.g. Other disorders of neurohypophysis",diagnoses_icd,icd_code + icd_version,first 3 characters = 253
+F510,icd9_299,icd_category,"ICD9 category 299, e.g. Autistic disorder, current or active state",diagnoses_icd,icd_code + icd_version,first 3 characters = 299
+F511,icd9_300,icd_category,"ICD9 category 300, e.g. Dysthymic disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = 300
+F512,icd9_301,icd_category,"ICD9 category 301, e.g. Borderline personality disorder",diagnoses_icd,icd_code + icd_version,first 3 characters = 301
+F513,icd9_312,icd_category,"ICD9 category 312, e.g. Unspecified disturbance of conduct",diagnoses_icd,icd_code + icd_version,first 3 characters = 312
+F514,icd9_331,icd_category,"ICD9 category 331, e.g. Obstructive hydrocephalus",diagnoses_icd,icd_code + icd_version,first 3 characters = 331
+F515,icd9_333,icd_category,"ICD9 category 333, e.g. Essential and other specified forms of tremor",diagnoses_icd,icd_code + icd_version,first 3 characters = 333
+F516,icd9_339,icd_category,"ICD9 category 339, e.g. Drug induced headache, not elsewhere classified",diagnoses_icd,icd_code + icd_version,first 3 characters = 339
+F517,icd9_340,icd_category,"ICD9 category 340, e.g. Multiple sclerosis",diagnoses_icd,icd_code + icd_version,first 3 characters = 340

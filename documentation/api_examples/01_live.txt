@@ -1,0 +1,6 @@
+GET https://localhost:8443/api/v1/health/live   role: none
+HTTP 200
+{
+  "status": "alive",
+  "api_version": "1.0"
+}

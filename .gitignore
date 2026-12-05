@@ -1,0 +1,13 @@
+.venv/
+blockchain/
+.env
+logs/
+__pycache__/
+.pytest_cache/
+data/processed/
+data/reports/
+certs/
+secrets/
+data/collaboration/
+data/v2_requests/
+*.log

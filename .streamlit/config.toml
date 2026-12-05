@@ -1,0 +1,8 @@
+# Streamlit settings for this project
+[server]
+address = "127.0.0.1"      # only this computer can open the app
+port = 8502                # the original project uses 8501
+showEmailPrompt = false    # no e-mail question at the first start
+
+[browser]
+gatherUsageStats = false   # send no usage statistics

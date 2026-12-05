@@ -1,0 +1,70 @@
+POST https://localhost:8443/api/v1/policy/verify   role: auditor
+HTTP 200
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": 1,
+      "name": "read governance JSON",
+      "ok": true,
+      "detail": "C:\\Shireen\\Uni\\Exam Blockchain\\Imp_v2\\data\\governance\\governance_rules.json"
+    },
+    {
+      "step": 2,
+      "name": "validate structure",
+      "ok": true,
+      "detail": "policy and all rules have the required fields"
+    },
+    {
+      "step": 3,
+      "name": "calculate SHA-256",
+      "ok": true,
+      "detail": "computed cc921dcd54ceafe0... stored cc921dcd54ceafe0..."
+    },
+    {
+      "step": 4,
+      "name": "publish policy record",
+      "ok": true,
+      "detail": "not requested (add --publish)"
+    },
+    {
+      "step": 5,
+      "name": "retrieve latest published record",
+      "ok": true,
+      "detail": "stream governance_rules, key MEDGOV-POLICY, 3 version(s), confirmations 363"
+    },
+    {
+      "step": 6,
+      "name": "verify retrieved hash",
+      "ok": true,
+      "detail": "chain cc921dcd54ceafe0... = recomputed cc921dcd54ceafe0... = local file"
+    },
+    {
+      "step": 7,
+      "name": "check policy version",
+      "ok": true,
+      "detail": "chain v3, ledger v3, local file v3"
+    },
+    {
+      "step": 8,
+      "name": "return results to the orchestrator",
+      "ok": true,
+      "detail": "all checks passed"
+    },
+    {
+      "step": 9,
+      "name": "record transaction id",
+      "ok": true,
+      "detail": "txid 6c5c4ef5ab5355fc... matches the ledger"
+    },
+    {
+      "step": 10,
+      "name": "auditable history",
+      "ok": true,
+      "detail": "3 versions, each linked to the previous hash"
+    }
+  ],
+  "policy_version": 3,
+  "txid": "6c5c4ef5ab5355fca7a4d13965cae80ca04289e8bdbd93c3b330fbd800a5db92",
+  "checked_at": "2026-12-05T05:17:52+00:00"
+}

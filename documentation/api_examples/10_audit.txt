@@ -1,0 +1,54 @@
+GET https://localhost:8443/api/v1/audit?last=2   role: auditor
+HTTP 200
+{
+  "entries": [
+    {
+      "processing_id": "PROC-CEF76E24606D",
+      "time": "2026-12-05T05:16:55+00:00",
+      "policy_version": 3,
+      "policy_hash": "cc921dcd54ceafe09324c61605c45231cab657bee71b110cfb29aea20c10a014",
+      "allowed": true,
+      "rules": {
+        "HIPAA-MIN-NECESSARY": "pass",
+        "HIPAA-DEIDENTIFY": "pass",
+        "HIPAA-AUDIT": "pass",
+        "GDPR-CONSENT": "pass",
+        "GDPR-PRINCIPLES": "pass",
+        "GDPR-HUMAN-REVIEW": "pass",
+        "JURISDICTION-FORMULARY": "pass"
+      },
+      "formulary": "pakistan_drap",
+      "stage": "release",
+      "agents_completed": [
+        "blockchain",
+        "feature_mapping",
+        "governance",
+        "knowledge_base",
+        "ml",
+        "nlp",
+        "user_interaction"
+      ],
+      "collaboration_log_sha256": "d14ae363ec8912a6a40915be9c32382f46463cd27fc19dc36aa33cb17288418c",
+      "txid": "17885b274ddbc3ccf69f9d92c4d42f8095413694de670723960dff25a0ae4729"
+    },
+    {
+      "processing_id": "PROC-10BEB622F11C",
+      "time": "2026-12-05T05:17:04+00:00",
+      "policy_version": 3,
+      "policy_hash": "cc921dcd54ceafe09324c61605c45231cab657bee71b110cfb29aea20c10a014",
+      "allowed": false,
+      "rules": {
+        "HIPAA-MIN-NECESSARY": "pass",
+        "HIPAA-DEIDENTIFY": "pass",
+        "HIPAA-AUDIT": "pass",
+        "GDPR-CONSENT": "BLOCK",
+        "GDPR-PRINCIPLES": "pass",
+        "GDPR-HUMAN-REVIEW": "pass",
+        "JURISDICTION-FORMULARY": "pass"
+      },
+      "formulary": "pakistan_drap",
+      "stage": "pre-processing",
+      "txid": "5805b080b4eda5b4ff3c5e704fefe61244414f089d93cb786aae10c9fe87e4ae"
+    }
+  ]
+}

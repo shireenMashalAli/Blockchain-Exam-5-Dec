@@ -1,0 +1,138 @@
+{
+  "policy_id": "MEDGOV-POLICY",
+  "policy_version": 3,
+  "effective_date": "2026-12-04T22:50:58+00:00",
+  "previous_policy_hash": "05ed86f000e2cb0495260054b9e0402e879c967ada55850d0d64c251d7e964aa",
+  "verification_status": "verified against official source",
+  "rules": [
+    {
+      "rule_id": "HIPAA-MIN-NECESSARY",
+      "regulation": "HIPAA Privacy Rule, 45 CFR 164.502(b)",
+      "jurisdiction": "US",
+      "rule_description": "Use only the minimum necessary health information: fields that are not needed are dropped.",
+      "effective_date": "2003-04-14",
+      "source_url": "https://www.ecfr.gov/current/title-45/section-164.502",
+      "rule_type": "allowed_fields",
+      "parameters": {
+        "fields": [
+          "text",
+          "age",
+          "gender",
+          "history"
+        ]
+      },
+      "source_text_sha256": "e867cdd706b53b8a1fcf17e79866b589b86a943b7e7b5cae350905abc8acea52",
+      "pending_amendments": [
+        "Link to an amendment published at 91 FR 74963, Nov. 19, 2026."
+      ],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "HIPAA-DEIDENTIFY",
+      "regulation": "HIPAA Privacy Rule, 45 CFR 164.514(b)",
+      "jurisdiction": "US",
+      "rule_description": "Remove direct identifiers from the text before processing.",
+      "effective_date": "2003-04-14",
+      "source_url": "https://www.ecfr.gov/current/title-45/section-164.514",
+      "rule_type": "redact_identifiers",
+      "parameters": {
+        "kinds": [
+          "email",
+          "cnic",
+          "phone",
+          "name"
+        ]
+      },
+      "source_text_sha256": "740234a150199528ed42a6e24aa33af1ed0a080430e886074215e85b3b631c51",
+      "pending_amendments": [
+        "Link to an amendment published at 91 FR 74964, Nov. 19, 2026."
+      ],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "HIPAA-AUDIT",
+      "regulation": "HIPAA Security Rule, 45 CFR 164.312(b)",
+      "jurisdiction": "US",
+      "rule_description": "Record every processing decision in an audit trail that holds no health data.",
+      "effective_date": "2005-04-20",
+      "source_url": "https://www.ecfr.gov/current/title-45/section-164.312",
+      "rule_type": "audit",
+      "parameters": {
+        "stream": "governance_audit"
+      },
+      "source_text_sha256": "395ec6cb7d126c9b6cd9ffad51d517ec6b3eb35e2c93fc063f0a21bfff1e8d19",
+      "pending_amendments": [],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "GDPR-CONSENT",
+      "regulation": "GDPR Article 9(2)(a)",
+      "jurisdiction": "EU",
+      "rule_description": "Health data is processed only with the explicit consent of the user.",
+      "effective_date": "2018-05-25",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "rule_type": "require_consent",
+      "parameters": {},
+      "source_text_sha256": "6eaeb14771a4c197e3d38f347022b2e18c7361dc509936e383d1d26596cffb3b",
+      "pending_amendments": [],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "GDPR-PRINCIPLES",
+      "regulation": "GDPR Article 5(1)",
+      "jurisdiction": "EU",
+      "rule_description": "Purpose limitation and data minimisation: the stated purpose must be an allowed one.",
+      "effective_date": "2018-05-25",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "rule_type": "allowed_purposes",
+      "parameters": {
+        "purposes": [
+          "educational_demonstration"
+        ]
+      },
+      "source_text_sha256": "a2ccbfbe5a1ac6d07a1fbf0fbf08f946782b139b99e466d23d1221f4cfd56be7",
+      "pending_amendments": [],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "GDPR-HUMAN-REVIEW",
+      "regulation": "GDPR Article 22",
+      "jurisdiction": "EU",
+      "rule_description": "No decision is based only on automated processing: the report needs review by a clinician.",
+      "effective_date": "2018-05-25",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "rule_type": "notice",
+      "parameters": {
+        "text": "This output must be reviewed by a qualified healthcare professional."
+      },
+      "source_text_sha256": "46a9920a27f0016f75ca47c6684c7d3f4cf39d0374cfc19fbc3871b4a1a2e16f",
+      "pending_amendments": [],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "verified against official source"
+    },
+    {
+      "rule_id": "JURISDICTION-FORMULARY",
+      "regulation": "Project rule (DRAP register of registered products)",
+      "jurisdiction": "PK",
+      "effective_date": "2026-12-04",
+      "rule_description": "Medicine references come from the formulary of the configured jurisdiction. For Pakistan only products shown as active in the DRAP register are allowed.",
+      "source_url": "https://eapp.dra.gov.pk/WebProductIndex.php",
+      "rule_type": "select_formulary",
+      "parameters": {
+        "jurisdiction": "PK",
+        "formulary": "pakistan_drap",
+        "require_registration_status": "Active"
+      },
+      "source_text_sha256": null,
+      "pending_amendments": [],
+      "retrieval_date": "2026-12-04T22:50:58+00:00",
+      "verification_status": "project rule - source reachable"
+    }
+  ],
+  "policy_hash": "cc921dcd54ceafe09324c61605c45231cab657bee71b110cfb29aea20c10a014"
+}

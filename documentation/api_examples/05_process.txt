@@ -1,0 +1,300 @@
+POST https://localhost:8443/api/v1/process   role: clinician
+request body: {"text": "I have nausea, vomiting, cough and fever.", "consent": true}
+HTTP 200
+{
+  "api_version": "1.0",
+  "processing_id": "PROC-CEF76E24606D",
+  "status": "completed",
+  "governance_enabled": true,
+  "disclaimer": "AI-GENERATED EDUCATIONAL MEDICAL RECOMMENDATION — NOT A VALID CLINICAL PRESCRIPTION.",
+  "governance": {
+    "policy_version": 3,
+    "policy_hash": "cc921dcd54ceafe09324c61605c45231cab657bee71b110cfb29aea20c10a014",
+    "verification": "VERIFIED ON CHAIN",
+    "policy_txid": "6c5c4ef5ab5355fca7a4d13965cae80ca04289e8bdbd93c3b330fbd800a5db92",
+    "audit_txid": "17885b274ddbc3ccf69f9d92c4d42f8095413694de670723960dff25a0ae4729",
+    "audit_verified_on_chain": true,
+    "rules": {
+      "HIPAA-MIN-NECESSARY": "pass",
+      "HIPAA-DEIDENTIFY": "pass",
+      "HIPAA-AUDIT": "pass",
+      "GDPR-CONSENT": "pass",
+      "GDPR-PRINCIPLES": "pass",
+      "GDPR-HUMAN-REVIEW": "pass",
+      "JURISDICTION-FORMULARY": "pass"
+    }
+  },
+  "symptoms": [
+    "Nausea",
+    "Vomiting",
+    "Cough",
+    "Fever"
+  ],
+  "features": {
+    "dimension": 517,
+    "known": 4,
+    "not_mentioned": 513
+  },
+  "mimic_mapping": [
+    {
+      "entity": "Nausea",
+      "feature": "sym_nausea",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78701, 78702, R112",
+      "admissions": 5,
+      "status": "mapped"
+    },
+    {
+      "entity": "Vomiting",
+      "feature": "sym_vomiting",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78701, R112",
+      "admissions": 4,
+      "status": "mapped"
+    },
+    {
+      "entity": "Cough",
+      "feature": "sym_cough",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "none",
+      "admissions": 0,
+      "status": "no equivalent in this demo dataset"
+    },
+    {
+      "entity": "Fever",
+      "feature": "sym_fever",
+      "mimic_table": "diagnoses_icd",
+      "codes_found": "78061, 78062, R5081, R5084, R509",
+      "admissions": 9,
+      "status": "mapped"
+    }
+  ],
+  "mapping_failures": [
+    {
+      "entity": "Cough",
+      "reason": "no equivalent in this demo dataset"
+    }
+  ],
+  "prediction": {
+    "model": "Ensemble (soft voting)",
+    "group": "Other",
+    "confidence_uncalibrated": 0.5204,
+    "test_accuracy": 0.4638,
+    "baseline_accuracy": 0.3623,
+    "reliability": "LOW - the model has only a few of its 517 inputs and was trained on 275 hospital admissions"
+  },
+  "per_model": {
+    "rf": {
+      "group": "Other",
+      "confidence_uncalibrated": 0.3496
+    },
+    "svm": {
+      "group": "Other",
+      "confidence_uncalibrated": 0.4858
+    },
+    "gb": {
+      "group": "Other",
+      "confidence_uncalibrated": 0.7259
+    },
+    "ensemble": {
+      "group": "Other",
+      "confidence_uncalibrated": 0.5204
+    }
+  },
+  "jurisdiction": "PK",
+  "medicines": [
+    {
+      "generic_name": "Paracetamol",
+      "for_symptoms": [
+        "Fever"
+      ],
+      "products": [
+        {
+          "brand": "Disprol Susp",
+          "registration_no": "000484",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=000484"
+        },
+        {
+          "brand": "Paracetamol Suspension",
+          "registration_no": "001517",
+          "registration_status": "Verified / Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=001517"
+        },
+        {
+          "brand": "Disprol Tablet",
+          "registration_no": "001657",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=001657"
+        }
+      ]
+    },
+    {
+      "generic_name": "Ibuprofen",
+      "for_symptoms": [
+        "Fever"
+      ],
+      "products": [
+        {
+          "brand": "BRUFEN 200MG TAB",
+          "registration_no": "000072",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=000072"
+        },
+        {
+          "brand": "BRUFEN 400MG TAB",
+          "registration_no": "001541",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=001541"
+        },
+        {
+          "brand": "Eprofen 400mg Tablet",
+          "registration_no": "001967",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=001967"
+        }
+      ]
+    },
+    {
+      "generic_name": "Domperidone",
+      "for_symptoms": [
+        "Nausea",
+        "Vomiting"
+      ],
+      "products": [
+        {
+          "brand": "Pelton 10mg Tab",
+          "registration_no": "016836",
+          "registration_status": "Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=016836"
+        },
+        {
+          "brand": "Unidon Tablets",
+          "registration_no": "020359",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=020359"
+        },
+        {
+          "brand": "Almedon Suspension",
+          "registration_no": "020503",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=020503"
+        }
+      ]
+    },
+    {
+      "generic_name": "Ondansetron",
+      "for_symptoms": [
+        "Nausea",
+        "Vomiting"
+      ],
+      "products": [
+        {
+          "brand": "Onset-8 Tablet",
+          "registration_no": "025989",
+          "registration_status": "Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=025989"
+        },
+        {
+          "brand": "Onderon SR Tab",
+          "registration_no": "029097",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=029097"
+        },
+        {
+          "brand": "Welon SR Tab",
+          "registration_no": "029106",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=029106"
+        }
+      ]
+    },
+    {
+      "generic_name": "Dextromethorphan",
+      "for_symptoms": [
+        "Cough"
+      ],
+      "products": [
+        {
+          "brand": "Pacifics DM Cough Syrup",
+          "registration_no": "016644",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=016644"
+        },
+        {
+          "brand": "Brintyl  Syrup",
+          "registration_no": "020187",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=020187"
+        },
+        {
+          "brand": "Pulmox -DM Syrup 10mg/5ml",
+          "registration_no": "040790",
+          "registration_status": "Provisionally Active",
+          "source_url": "https://eapp.dra.gov.pk/product_view_web.php?reg_no=040790"
+        }
+      ]
+    }
+  ],
+  "withheld": [],
+  "emergency_alerts": [],
+  "recommendation": "The medicines listed are references from the selected formulary, not a prescription. Ask a doctor or pharmacist whether any of them is suitable for you, and in what dose. See a doctor if symptoms are severe, last more than a few days, get worse or new symptoms appear.",
+  "agents": [
+    {
+      "agent": "1. User Interaction Agent",
+      "status": "completed",
+      "detail": "request validated, session PROC-CEF76E24606D",
+      "ms": 4
+    },
+    {
+      "agent": "2. Biomedical NLP Agent",
+      "status": "completed",
+      "detail": "BioBERT v1.1 and NER layer loaded",
+      "ms": 2
+    },
+    {
+      "agent": "6. Blockchain Agent",
+      "status": "completed",
+      "detail": "policy v3 - VERIFIED ON CHAIN",
+      "ms": 80
+    },
+    {
+      "agent": "5. Governance Agent",
+      "status": "completed",
+      "detail": "policy v3: allowed; formulary 'pakistan_drap'",
+      "ms": 4
+    },
+    {
+      "agent": "2. Biomedical NLP Agent",
+      "status": "completed",
+      "detail": "symptoms: Nausea, Vomiting, Cough, Fever; 517 features, 4 known",
+      "ms": 308
+    },
+    {
+      "agent": "7. Medical Knowledge Base Agent",
+      "status": "completed",
+      "detail": "5 medicine(s) from 'pakistan_drap', 0 withheld",
+      "ms": 1052
+    },
+    {
+      "agent": "3. Clinical Feature Mapping Agent",
+      "status": "completed",
+      "detail": "3 of 4 entities in MIMIC-IV demo; 513 features not mentioned; record saved; 1 failure(s) reported",
+      "ms": 1082
+    },
+    {
+      "agent": "4. Machine Learning Agent",
+      "status": "completed",
+      "detail": "Ensemble (soft voting): Other (52%, uncalibrated; test accuracy 46%)",
+      "ms": 733
+    },
+    {
+      "agent": "5. Governance Agent",
+      "status": "completed",
+      "detail": "release approved: 3 of 3 checks passed; audit entry prepared",
+      "ms": 2
+    },
+    {
+      "agent": "6. Blockchain Agent",
+      "status": "completed",
+      "detail": "audit entry 17885b274ddbc3cc...

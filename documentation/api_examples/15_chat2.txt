@@ -1,0 +1,11 @@
+POST https://localhost:8443/api/v1/chat   role: clinician
+request body: {"message": "yes", "session_id": "SES-28C5131A50164292"}
+HTTP 200
+{
+  "api_version": "1.0",
+  "session_id": "SES-28C5131A50164292",
+  "reply": "**I understood:** fever, headache.\n\n**Medicine references** (Pakistan - DRAP register of registered products)\n- **Paracetamol** for fever, headache: Disprol Susp (000484); Paracetamol Suspension (001517); Disprol Tablet (001657)\n- **Ibuprofen** for fever, headache: BRUFEN 200MG TAB (000072); BRUFEN 400MG TAB (001541); Eprofen 400mg Tablet (001967)\n\nThe medicines listed are references from the selected formulary, not a prescription. Ask a doctor or pharmacist whether any of them is suitable for you, and in what dose. See a doctor if symptoms are severe, last more than a few days, get worse or new symptoms appear.\n\n**Predicted body-system group:** Other (62%, Ensemble (soft voting)). Low reliability, not a diagnosis, and not used to choose medicines.\n\n**Governance:** ON, policy version 3, VERIFIED ON CHAIN. Audit transaction ee09b2bca423135b...\n\nYou can also tell me your age, medical history, allergies. I cannot check interactions with medicines you already take.\n\nAI-GENERATED EDUCATIONAL MEDICAL RECOMMENDATION — NOT A VALID CLINICAL PRESCRIPTION.",
+  "mode": "on",
+  "processing_id": "PROC-2BDBD7CB6684",
+  "status": "completed"
+}
